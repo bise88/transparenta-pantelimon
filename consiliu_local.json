@@ -1,6 +1,506 @@
 {
- "actualizat_la": "2026-11-09T16:52",
+ "actualizat_la": "2026-11-30T19:50",
  "documente": [
+  {
+   "data": "2026-11-27",
+   "etag": "\"d1e66e-6613601e79d86\"",
+   "hotarari": [
+    {
+     "cine_e_afectat": "Locuitorii orașului Pantelimon și instituțiile din aparatul de specialitate al primăriei",
+     "data": "2026-11-26",
+     "fara_anexe": true,
+     "generat_la": "2026-11-30",
+     "model": "claude-haiku-5-5",
+     "nr": 262,
+     "obiect": "Proiect de hotărâre privind rectificarea bugetului creditelor interne pe anul 2026 al orașului Pantelimon",
+     "pagina": 1,
+     "pagini": 4,
+     "rezumat": "Se propune aprobarea majorării bugetului creditelor interne pe anul 2026 cu suma totală de 11.418.000 lei. Proiectul prevede și includerea în buget a unor cheltuieli de dezvoltare, cu finanțare din fonduri externe nerambursabile (FEDR) și cheltuieli de capital pentru active fixe. Primarul și aparatul de specialitate ar urma să ducă la îndeplinire hotărârea.",
+     "stare": "rezumat",
+     "sume": [
+      "11.418.000 lei"
+     ]
+    },
+    {
+     "data": "2026-11-26",
+     "motive": [
+      "posibil nume de persoană privată"
+     ],
+     "nr": 263,
+     "obiect": "",
+     "pagina": 5,
+     "pagini": 8,
+     "stare": "doar_titlu",
+     "verificat_la": "2026-11-30"
+    },
+    {
+     "cine_e_afectat": "Funcţionarii publici din aparatul de specialitate al primarului oraşului Pantelimon care ocupă funcţii de inspector, clasa I",
+     "data": "2026-11-26",
+     "fara_anexe": true,
+     "generat_la": "2026-11-30",
+     "model": "claude-haiku-5-5",
+     "nr": 264,
+     "obiect": "Transformarea unor funcţii publice de execuţie de inspector, clasa I, în funcţii de consilier, clasa I, în Organigrama și Statul de funcţii al primăriei",
+     "pagina": 13,
+     "pagini": 15,
+     "rezumat": "Se propune transformarea funcţiilor de inspector, clasa I, care nu au atribuţii de inspecţie şi control, în funcţii de consilier, clasa I, cu menţinerea gradului profesional al funcţionarilor numiţi în aceste funcţii, conform Legii nr. 165/2026. Proiectul prevede emiterea dispoziţiilor de numire, actualizarea fişelor de post şi modificarea Regulamentului de Organizare şi Funcţionare în 60 de zile. Proiectul nu a fost adoptat încă.",
+     "stare": "rezumat",
+     "sume": []
+    }
+   ],
+   "lungime": 13756014,
+   "pagini": 27,
+   "sha256": "9e23b5f04f5e6c45485487dca39bd10b7b39e3b6c1babd5df33f104615dad014",
+   "tip": "proiecte",
+   "tip_sedinta": "extraordinară cu convocare de îndată",
+   "titlu": "Proiecte de hotarare supuse aprobarii sedintei extraordinara cu convocare de indata din 27.11.2026",
+   "url": "https://www.primariapantelimon.ro/assets/media0405/Proiecte-de-hotarare-supuse-aprobarii-sedintei-extraordinara-cu-convocare-de-indata-din-27.11.2026.pdf",
+   "vazut_la": "2026-11-30"
+  },
+  {
+   "data": "2026-11-25",
+   "etag": "\"2d23161-66102576fe1b5\"",
+   "hotarari": [
+    {
+     "cine_e_afectat": "Operatorii de jocuri de noroc care desfășoară activitatea în locații fizice din oraș și locuitorii orașului Pantelimon",
+     "data": "2026-11-12",
+     "fara_anexe": true,
+     "generat_la": "2026-11-30",
+     "model": "claude-haiku-5-5",
+     "nr": 234,
+     "obiect": "Proiect de hotărâre privind aprobarea Regulamentului pentru jocurile de noroc în locații fizice din Orașul Pantelimon",
+     "pagina": 1,
+     "pagini": 13,
+     "rezumat": "Proiectul propune aprobarea desfășurării jocurilor de noroc pe raza orașului Pantelimon, de către operatorii care dețin licențe și autorizații de la instituțiile naționale competente, și aprobarea unui regulament care stabilește regulile acestei activități. Proiectul prevede și completarea listei de taxe și impozite locale cu o categorie nouă, precum și publicarea hotărârii pe site-ul primăriei. Proiectul nu a fost adoptat încă.",
+     "stare": "rezumat",
+     "sume": []
+    },
+    {
+     "data": "2026-11-12",
+     "motive": [
+      "posibil nume de persoană privată"
+     ],
+     "nr": 235,
+     "obiect": "",
+     "pagina": 14,
+     "pagini": 3,
+     "stare": "doar_titlu",
+     "verificat_la": "2026-11-30"
+    },
+    {
+     "cine_e_afectat": "Doi proprietari persoane fizice care solicită planul urbanistic și vecinii terenului",
+     "data": "2026-11-12",
+     "fara_anexe": false,
+     "generat_la": "2026-11-30",
+     "model": "claude-haiku-5-5",
+     "nr": 236,
+     "obiect": "Proiect de hotărâre privind aprobarea unui Plan Urbanistic de Detaliu pentru construire locuință, împrejmuire, branșamente utilități și organizare de șantier",
+     "pagina": 17,
+     "pagini": 2,
+     "rezumat": "Se propune aprobarea unui Plan Urbanistic de Detaliu pentru construirea unei locuințe, împrejmuire, branșamente la utilități și organizare de șantier pe un teren din oraș, de 285 mp, solicitat de doi proprietari persoane fizice. Documentația ar avea valabilitate de doi ani de la aprobare, iar primarul, prin aparatul de specialitate, ar urma să aducă la îndeplinire hotărârea.",
+     "stare": "rezumat",
+     "sume": []
+    },
+    {
+     "cine_e_afectat": "Un proprietar de teren din oraș (persoană fizică solicitantă) și locuitorii din zona vizată de planul urbanistic",
+     "data": "2026-11-12",
+     "fara_anexe": false,
+     "generat_la": "2026-11-30",
+     "model": "claude-haiku-5-5",
+     "nr": 237,
+     "obiect": "Proiect de hotărâre pentru aprobarea unui Plan Urbanistic de Detaliu pentru construire locuință, împrejmuire și branșamente, la Pantelimon",
+     "pagina": 19,
+     "pagini": 1,
+     "rezumat": "Se propune aprobarea unui Plan Urbanistic de Detaliu pentru construirea unei locuințe, împrejmuire, branșamente la utilități și organizare de șantier pe un teren din oraș, solicitat de o persoană fizică. Documentația ar avea valabilitate de doi ani de la aprobare.",
+     "stare": "rezumat",
+     "sume": []
+    },
+    {
+     "cine_e_afectat": "Un proprietar de teren din oraș, solicitant al planului urbanistic",
+     "data": "2026-11-12",
+     "fara_anexe": false,
+     "generat_la": "2026-11-30",
+     "model": "claude-haiku-5-5",
+     "nr": 238,
+     "obiect": "Proiect de hotărâre pentru aprobarea unui Plan Urbanistic de Detaliu pentru construire locuință, împrejmuire și branșamente la utilități",
+     "pagina": 20,
+     "pagini": 1,
+     "rezumat": "Se propune aprobarea unui Plan Urbanistic de Detaliu pentru construirea unei locuințe, împrejmuire, branșamente la utilități și organizare de șantier pe un teren de 259 mp din oraș, solicitat de o persoană fizică. Documentația ar avea valabilitate de doi ani de la aprobare.",
+     "stare": "rezumat",
+     "sume": []
+    },
+    {
+     "cine_e_afectat": "Un proprietar persoană fizică și locuitorii din zona terenului vizat",
+     "data": "2026-11-12",
+     "fara_anexe": false,
+     "generat_la": "2026-11-30",
+     "model": "claude-haiku-5-5",
+     "nr": 239,
+     "obiect": "Aprobarea unui Plan Urbanistic de Detaliu pentru construire locuință, împrejmuire și utilități pe un teren din oraș",
+     "pagina": 21,
+     "pagini": 1,
+     "rezumat": "Se propune aprobarea unui Plan Urbanistic de Detaliu pentru construirea unei locuințe, împrejmuire, branșamente la utilități și organizare de șantier, solicitat de un proprietar pentru un teren de 259 mp. Documentația ar fi valabilă doi ani de la aprobare.",
+     "stare": "rezumat",
+     "sume": []
+    },
+    {
+     "cine_e_afectat": "Trei persoane fizice care solicită planul urbanistic și locuitorii din zona terenului respectiv.",
+     "data": "2026-11-12",
+     "fara_anexe": false,
+     "generat_la": "2026-11-30",
+     "model": "claude-haiku-5-5",
+     "nr": 240,
+     "obiect": "Proiect de hotărâre pentru aprobarea unui Plan Urbanistic de Detaliu pentru construire locuințe, împrejmuire și branșamente la utilități.",
+     "pagina": 22,
+     "pagini": 1,
+     "rezumat": "Se propune aprobarea Planului Urbanistic de Detaliu pentru construirea de locuințe, împrejmuire, branșamente la utilități și organizare de șantier, solicitat de trei persoane fizice, pe un teren de 846 mp în orașul Pantelimon. Documentația ar fi valabilă doi ani de la aprobare. Hotărârea nu a fost adoptată încă.",
+     "stare": "rezumat",
+     "sume": []
+    },
+    {
+     "cine_e_afectat": "Societatea comercială beneficiară a documentației și locuitorii din zona terenului vizat",
+     "data": "2026-11-12",
+     "fara_anexe": false,
+     "generat_la": "2026-11-30",
+     "model": "claude-haiku-5-5",
+     "nr": 241,
+     "obiect": "Proiect de hotărâre pentru aprobarea unui Plan Urbanistic de Detaliu pentru construire locuință, împrejmuire și branșamente pe o parcelă din oraș",
+     "pagina": 23,
+     "pagini": 1,
+     "rezumat": "Se propune aprobarea unui Plan Urbanistic de Detaliu pentru construirea unei locuințe, împrejmuire, branșamente la utilități și organizare de șantier pe un teren de 352 mp, solicitat de o societate comercială. Documentația ar avea valabilitate de doi ani de la aprobare, iar hotărârea ar urma să fie comunicată instituțiilor interesate și adusă la cunoștință publică.",
+     "stare": "rezumat",
+     "sume": []
+    },
+    {
+     "data": "2026-11-12",
+     "motive": [
+      "posibil nume de persoană privată"
+     ],
+     "nr": 242,
+     "obiect": "",
+     "pagina": 24,
+     "pagini": 1,
+     "stare": "doar_titlu",
+     "verificat_la": "2026-11-30"
+    },
+    {
+     "data": "2026-11-12",
+     "motive": [
+      "posibil nume de persoană privată"
+     ],
+     "nr": 243,
+     "obiect": "privind aprobarea unui P.U.Z.- modificare indici urbanistici -construire/extindere hală depozitare. Beneficiar G.Canale & C.România S.R.L",
+     "pagina": 25,
+     "pagini": 1,
+     "stare": "doar_titlu",
+     "verificat_la": "2026-11-30"
+    },
+    {
+     "cine_e_afectat": "Societatea Cage Expert Grup Imobiliar S.R.L., beneficiară a proiectului, și locuitorii din zona terenului vizat",
+     "data": "2026-11-12",
+     "fara_anexe": false,
+     "generat_la": "2026-11-30",
+     "model": "claude-haiku-5-5",
+     "nr": 244,
+     "obiect": "Aprobarea unui Plan Urbanistic Zonal pentru un complex comercial cu depozite, parcări și accese, pe o societate comercială",
+     "pagina": 26,
+     "pagini": 1,
+     "rezumat": "Se propune aprobarea Planului Urbanistic Zonal pentru comerț și servicii, complex comercial cu depozite, parcări, accese, anexe, utilități și împrejmuire, solicitat de Cage Expert Grup Imobiliar S.R.L. pentru un teren din oraș de aproximativ 35.458 mp. Se propune și stabilirea perioadei de valabilitate a documentației la zece ani de la aprobare.",
+     "stare": "rezumat",
+     "sume": []
+    },
+    {
+     "cine_e_afectat": "locuitorii orașului Pantelimon",
+     "data": "2026-11-12",
+     "fara_anexe": false,
+     "generat_la": "2026-11-30",
+     "model": "claude-haiku-5-5",
+     "nr": 245,
+     "obiect": "Modificarea HCL nr. 49/2024 privind indicatorii tehnico-economici pentru amenajarea spațiilor de agrement din zona Tineretului, Pantelimon",
+     "pagina": 27,
+     "pagini": 2,
+     "rezumat": "Se propune modificarea denumirii obiectivului de investiții, eliminând zona culte și cultură, și actualizarea indicatorilor tehnico-economici din HCL nr. 49/2024. Valoarea totală propusă este de 29.773.079,46 lei fără TVA și 35.993.992,64 lei cu TVA, iar durata de implementare de 18 luni.",
+     "stare": "rezumat",
+     "sume": [
+      "29.773.079,46 lei",
+      "35.993.992,64 lei",
+      "13.607.580,90 lei",
+      "16.465.172,89 lei"
+     ]
+    },
+    {
+     "cine_e_afectat": "Locuitorii orașului Pantelimon",
+     "data": "2026-11-12",
+     "fara_anexe": true,
+     "generat_la": "2026-11-30",
+     "model": "claude-haiku-5-5",
+     "nr": 246,
+     "obiect": "Completarea anexei la HCL nr. 51/2013 cu trei poziții noi, de la nr. 1203 la nr. 1205",
+     "pagina": 29,
+     "pagini": 5,
+     "rezumat": "Se propune completarea anexei prevăzute la HCL nr. 51/14 mai 2013, care cuprinde terenurile trecute în domeniul public al orașului, cu trei poziții noi, numerotate de la 1203 la 1205. Proiectul se bazează pe referatul de aprobare și pe referatul de specialitate al Serviciului Cadastru, Patrimoniu și Arhivă, precum și pe mai multe hotărâri anterioare de completare a aceleiași anexe.",
+     "stare": "rezumat",
+     "sume": []
+    },
+    {
+     "cine_e_afectat": "Societatea comercială S.C. BEST HOME RESIDENCE S.R.L., proprietara terenului din poziția 1202",
+     "data": "2026-11-12",
+     "fara_anexe": false,
+     "generat_la": "2026-11-30",
+     "model": "claude-haiku-5-5",
+     "nr": 247,
+     "obiect": "Rectificarea și completarea anexei la HCL 190/30.09.2026 privind un teren din oraș (poziția 1202)",
+     "pagina": 34,
+     "pagini": 1,
+     "rezumat": "Se propune rectificarea și completarea anexei la HCL nr. 190/30.09.2026, prin care la poziția nr. 1202 se notează ca proprietar o societate comercială, cu cota indiviză de 100%. Proiectul nu a fost adoptat încă.",
+     "stare": "rezumat",
+     "sume": []
+    },
+    {
+     "data": "2026-11-12",
+     "motive": [
+      "posibil nume de persoană privată"
+     ],
+     "nr": 248,
+     "obiect": "privind aprobarea Regulamentului de Organizare și Funcţionare și a componenței Comisiei Tehnice de Amenajare a Teritoriului şi Urbanism (C.T.A.T.U.) a Orașului Pantelimon",
+     "pagina": 35,
+     "pagini": 5,
+     "stare": "doar_titlu",
+     "verificat_la": "2026-11-30"
+    },
+    {
+     "cine_e_afectat": "Locuitorii din zona drumului de acces, situat pe un teren din oraș",
+     "data": "2026-11-20",
+     "fara_anexe": false,
+     "generat_la": "2026-11-30",
+     "model": "claude-haiku-5-5",
+     "nr": 253,
+     "obiect": "Proiect de hotărâre privind atribuirea denumirii de strada Ialomița I unui drum de acces din oraș",
+     "pagina": 40,
+     "pagini": 1,
+     "rezumat": "Se propune atribuirea denumirii de strada Ialomița I drumului de acces situat în T26, P 164/5 și 164/6, cu numărul cadastral 121111, care aparține domeniului public al orașului Pantelimon. Proiectul nu a fost adoptat încă.",
+     "stare": "rezumat",
+     "sume": []
+    },
+    {
+     "data": "2026-11-20",
+     "motive": [
+      "adresă exactă sau număr cadastral"
+     ],
+     "nr": 254,
+     "obiect": "privind darea în folosință gratuită a unui spațiu pentru desfășurarea activității Direcţiei de Asistenţă Socială (D.A.S.), Oraş Pantelimon, Judeţ Ilfov",
+     "pagina": 41,
+     "pagini": 4,
+     "stare": "doar_titlu",
+     "verificat_la": "2026-11-30"
+    },
+    {
+     "cine_e_afectat": "Locuitorii orașului Pantelimon și copiii care vor frecventa gradinița",
+     "data": "2026-11-20",
+     "fara_anexe": false,
+     "generat_la": "2026-11-30",
+     "model": "claude-haiku-5-5",
+     "nr": 255,
+     "obiect": "Modificarea valorii totale și a contribuției proprii la proiectul „Construire Gradiniță” din Pantelimon",
+     "pagina": 45,
+     "pagini": 2,
+     "rezumat": "Proiectul propune modificarea H.C.L. nr. 170/13.06.2024, prin care valoarea totală a proiectului „Construire Gradiniță” devine 53.611.392,21 lei inclusiv TVA. Se propune și modificarea contribuției proprii a orașului, de 2.648.271,84 lei inclusiv TVA, reprezentând cheltuielile neeligibile și contribuția de 5% din valoarea eligibilă. Proiectul nu a fost adoptat încă.",
+     "stare": "rezumat",
+     "sume": [
+      "53.611.392,21 lei",
+      "2.648.271,84 lei"
+     ]
+    },
+    {
+     "data": "2026-11-20",
+     "motive": [
+      "posibil nume de persoană privată"
+     ],
+     "nr": 256,
+     "obiect": "",
+     "pagina": 47,
+     "pagini": 2,
+     "stare": "doar_titlu",
+     "verificat_la": "2026-11-30"
+    },
+    {
+     "cine_e_afectat": "Locuitorii orașului Pantelimon",
+     "data": "2026-11-20",
+     "fara_anexe": true,
+     "generat_la": "2026-11-30",
+     "model": "claude-haiku-5-5",
+     "nr": 257,
+     "obiect": "Proiect de hotărâre privind rectificarea bugetului local și virarea creditelor pe anul 2026 la Pantelimon",
+     "pagina": 49,
+     "pagini": 29,
+     "rezumat": "Se propune majorarea bugetului local pe anul 2026 cu suma totală de 3.251.309 lei și virarea creditelor bugetare de la un capitol la altul în sumă totală de 5.000.000 lei. Se propune și actualizarea listei de investiții a bugetului rectificat, conform anexei.",
+     "stare": "rezumat",
+     "sume": [
+      "3.251.309 lei",
+      "5.000.000 lei"
+     ]
+    },
+    {
+     "cine_e_afectat": "Locuitorii orașului Pantelimon",
+     "data": "2026-11-20",
+     "fara_anexe": false,
+     "generat_la": "2026-11-30",
+     "model": "claude-haiku-5-5",
+     "nr": 258,
+     "obiect": "Modificarea HCL nr. 124/2025 privind proiectul „Amenajare spațiu verde Parc Pantelimon” pentru finanțare prin PR BI",
+     "pagina": 78,
+     "pagini": 2,
+     "rezumat": "Se propune modificarea valorii totale a proiectului „Amenajare spațiu verde Parc Pantelimon” la 21.273.354,35 lei (inclusiv TVA) și a contribuției proprii a orașului la 3.439.290,93 lei (inclusiv TVA), plus cofinanțarea de 3.923.493,97 lei (inclusiv TVA). Celelalte prevederi ale hotărârii anterioare rămân valabile.",
+     "stare": "rezumat",
+     "sume": [
+      "21.273.354,35 lei",
+      "3.439.290,93 lei",
+      "3.923.493,97 lei"
+     ]
+    },
+    {
+     "cine_e_afectat": "Elevii, părinții și unitățile de învățământ preuniversitar de stat și particular din orașul Pantelimon",
+     "data": "2026-11-20",
+     "fara_anexe": false,
+     "generat_la": "2026-11-30",
+     "model": "claude-haiku-5-5",
+     "nr": 259,
+     "obiect": "Proiect de hotărâre privind aprobarea rețelei școlare de stat și particular din Pantelimon pentru anul școlar 2027-2028",
+     "pagina": 80,
+     "pagini": 2,
+     "rezumat": "Se propune aprobarea rețelei școlare a învățământului preuniversitar de stat și particular din orașul Pantelimon pentru anul școlar 2027-2028, conform anexei la proiect. Proiectul se bazează pe decizia Inspectoratului Școlar Județean Ilfov și pe avizul comisiei de specialitate. Documentul este un proiect, deci nu a fost încă adoptat.",
+     "stare": "rezumat",
+     "sume": []
+    },
+    {
+     "cine_e_afectat": "Locuitorii orașului Pantelimon, în special gospodăriile care vor fi conectate la rețeaua de gaze naturale (378 de gospodării).",
+     "data": "2026-11-23",
+     "fara_anexe": true,
+     "generat_la": "2026-11-30",
+     "model": "claude-haiku-5-5",
+     "nr": 260,
+     "obiect": "Proiect de hotărâre privind aprobarea studiului de fezabilitate, indicatorilor tehnico-economici și devizului pentru extinderea rețelei de gaze naturale în Pantelimon",
+     "pagina": 82,
+     "pagini": 8,
+     "rezumat": "Se propune aprobarea studiului de fezabilitate, a indicatorilor tehnico-economici și a devizului general pentru extinderea sistemului de distribuție a gazelor naturale în oraș, obiectiv finanțat prin Programul Național de Investiții „Anghel Saligny”. Se propune și finanțarea de la bugetul local a sumei de 1.090.216,01 lei cu TVA, reprezentând cheltuielile neacoperite din program.",
+     "stare": "rezumat",
+     "sume": [
+      "1.090.216,01 Lei"
+     ]
+    },
+    {
+     "data": "2026-11-23",
+     "motive": [
+      "posibil nume de persoană privată"
+     ],
+     "nr": 261,
+     "obiect": "privind modificarea si completarea Statului de functii al",
+     "pagina": 90,
+     "pagini": 5,
+     "stare": "doar_titlu",
+     "verificat_la": "2026-11-30"
+    }
+   ],
+   "lungime": 47329633,
+   "pagini": 94,
+   "sha256": "594bdd8aef9e385aaf799ea2fcc5a6dfcbd1c14363f2b3a93b044960baa7a778",
+   "tip": "proiecte",
+   "tip_sedinta": "",
+   "titlu": "Proiecte de hotarare supuse aprobarii in sedinta din 25.11.2026",
+   "url": "https://www.primariapantelimon.ro/assets/media0405/Proiecte-de-hotarare-supuse-aprobarii-in-sedinta-din-25.11.2026.pdf",
+   "vazut_la": "2026-11-30"
+  },
+  {
+   "data": "2026-11-18",
+   "etag": "\"691adf-6607792dd765b\"",
+   "hotarari": [
+    {
+     "cine_e_afectat": "Locuitorii orașului Pantelimon",
+     "data": "2026-11-16",
+     "fara_anexe": false,
+     "generat_la": "2026-11-30",
+     "model": "claude-haiku-5-5",
+     "nr": 249,
+     "obiect": "Modificarea H.C.L. nr. 310/2024 privind modernizarea rețelei de iluminat public, etapa 4, orașul Pantelimon",
+     "pagina": 1,
+     "pagini": 2,
+     "rezumat": "Se propune modificarea articolului 5 din H.C.L. nr. 310/2024, prin actualizarea indicatorilor tehnico-economici și a valorilor devizului general pentru obiectivul de investiții de modernizare a iluminatului public, etapa 4. Valoarea totală propusă este de 3.317.518,60 lei cu TVA, sursa de finanțare fiind bugetul local și alte surse. Proiectul nu a fost adoptat încă.",
+     "stare": "rezumat",
+     "sume": [
+      "2.742.780,10 lei",
+      "533.100,00 lei",
+      "3.317.518,60 lei",
+      "645.051,00 lei",
+      "2,997,907,50 lei",
+      "319.611,10 lei"
+     ]
+    },
+    {
+     "cine_e_afectat": "Locuitorii orașului Pantelimon și entitățile publice ale orașului",
+     "data": "2026-11-16",
+     "fara_anexe": false,
+     "generat_la": "2026-11-30",
+     "model": "claude-haiku-5-5",
+     "nr": 250,
+     "obiect": "Aprobarea Studiului de Fezabilitate și a indicatorilor tehnico-economici pentru un proiect de panouri solare cu stocare, finanțat din Fondul de Modernizare",
+     "pagina": 3,
+     "pagini": 2,
+     "rezumat": "Se propune aprobarea Studiului de Fezabilitate și a indicatorilor tehnico-economici pentru investiția în producerea de energie electrică din surse solare, cu stocare integrată, pentru consumul propriu al orașului Pantelimon. Se propune includerea lucrărilor în bugetul orașului și aprobarea valorii totale a proiectului de 8.039.308,21 lei cu TVA, cu cofinanțare din fonduri proprii de 1.980.974,58 lei cu TVA. Se propune împuternicirea primarului să semneze actele necesare pentru finanțare și implementare.",
+     "stare": "rezumat",
+     "sume": [
+      "8.039.308,21 lei",
+      "1.392.421,27 lei",
+      "6.058.333,63 lei",
+      "1.051.446.34 lei",
+      "1.980.974,58 lei",
+      "340.974,93 lei"
+     ]
+    },
+    {
+     "cine_e_afectat": "Locuitorii orașului Pantelimon, prin obiectivul de investiții pentru imobilul de pe B-dul Biruinței, nr. 48-50, și Primăria orașului Pantelimon",
+     "data": "2026-11-18",
+     "fara_anexe": false,
+     "generat_la": "2026-11-30",
+     "model": "claude-haiku-5-5",
+     "nr": 251,
+     "obiect": "Modificarea hotărârilor anterioare privind obiectivul de investiții de renovare, reabilitare energetică și consolidare seismică a unui imobil de pe B-dul Biruinței, nr. 48-50",
+     "pagina": 5,
+     "pagini": 3,
+     "rezumat": "Proiectul propune aprobarea proiectului tehnic de execuție pentru obiectivul de investiții de renovare și consolidare seismică a imobilului de pe B-dul Biruinței, modificarea indicatorilor tehnico-economici prin anexa nr. 1 și modificarea finanțării de la bugetul local la suma de 8.773.739,87 lei cu TVA. Celelalte prevederi ale hotărârilor anterioare rămân valabile.",
+     "stare": "rezumat",
+     "sume": [
+      "8.773.739,87 lei"
+     ]
+    },
+    {
+     "cine_e_afectat": "Locuitorii orașului Pantelimon, prin investiția în sala de sport a orașului",
+     "data": "2026-11-16",
+     "fara_anexe": false,
+     "generat_la": "2026-11-30",
+     "model": "claude-haiku-5-5",
+     "nr": 252,
+     "obiect": "Modificarea indicatorilor tehnico-economici pentru obiectivul „Construire Sala de sport, Oraș Pantelimon”",
+     "pagina": 8,
+     "pagini": 2,
+     "rezumat": "Proiectul propune modificarea HCL nr. 166/2024 privind indicatorii tehnico-economici ai investiției Sala de sport. Valoarea totală a investiției este propusă la 2.548.176,64 lei fără TVA și 3.079.466,12 lei cu TVA, din care construcții-montaj 1.656.977,77 lei fără TVA și 2.004.943,11 lei cu TVA. Se propun și noi indicatori fizici, precum suprafața construită la sol de aproximativ 312,25 mp și durata de execuție de 12 luni.",
+     "stare": "rezumat",
+     "sume": [
+      "2.548.176,64 lei",
+      "3.079.466,12 lei",
+      "1.656.977,77 lei",
+      "2.004.943,11 lei"
+     ]
+    }
+   ],
+   "lungime": 6888159,
+   "pagini": 9,
+   "sha256": "c0755af6c9351ebe25b7ec81f775884fdbabbecdc3c3626062cb6c3fdad26e48",
+   "tip": "proiecte",
+   "tip_sedinta": "extraordinară cu convocare de îndată",
+   "titlu": "Proiecte de hotarare supuse aprobarii in sedinta extraordinara cu convocare de indata din 18.11.2026",
+   "url": "https://www.primariapantelimon.ro/assets/media0405/Proiecte-de-hotarare-supuse-aprobarii-in-sedinta-extraordinara-cu-convocare-de-indata-din-18.11.2026.pdf",
+   "vazut_la": "2026-11-30"
+  },
   {
    "data": "2026-10-28",
    "etag": "\"2aca43e-65ed23411f880\"",
@@ -447,7 +947,7 @@
    "tip_sedinta": "ordinară",
    "titlu": "Proiecte de hotarare supuse aprobarii in sedinta ordinara din 28.10.2026",
    "url": "https://www.primariapantelimon.ro/assets/media0405/Proiecte-de-hotarare-supuse-aprobarii-in-sedinta-ordinara-din-28.10.2026.pdf",
-   "vazut_la": "2026-11-09"
+   "vazut_la": "2026-11-30"
   },
   {
    "data": "2026-10-19",
@@ -473,7 +973,7 @@
    "tip_sedinta": "extraordinară cu convocare de îndată",
    "titlu": "Proiect de hotarare supus aprobării in sedinta extraordinara cu convocare de indata din 19.10.2026",
    "url": "https://www.primariapantelimon.ro/assets/media0405/Proiect-de-hotarare-supus-aprobării-in-sedinta-extraordinara-cu-convocare-de-indata-din-19.10.2026.pdf",
-   "vazut_la": "2026-11-09"
+   "vazut_la": "2026-11-30"
   },
   {
    "data": "2026-10-09",
@@ -508,7 +1008,7 @@
    "tip_sedinta": "extraordinară cu convocare de îndată",
    "titlu": "Proiect hotarare supus aprobarii sedinta extraordinara cu convocare de indata din 09.10.2026",
    "url": "https://www.primariapantelimon.ro/assets/media0405/Proiect-hotarare-supus-aprobarii-sedinta-extraordinara-cu-convocare-de-indata-din-09.10.2026.pdf",
-   "vazut_la": "2026-11-09"
+   "vazut_la": "2026-11-30"
   },
   {
    "data": "2026-09-30",
@@ -873,7 +1373,7 @@
    "tip_sedinta": "ordinară",
    "titlu": "Proiecte de hotarare supuse aprobarii in sedinta ordinara 30.09.2026",
    "url": "https://www.primariapantelimon.ro/assets/media0405/Proiecte-de-hotarare-supuse-aprobarii-in-sedinta-ordinara-30.09.2026.pdf",
-   "vazut_la": "2026-11-09"
+   "vazut_la": "2026-11-30"
   },
   {
    "data": "2026-08-12",
@@ -1123,7 +1623,7 @@
    "tip_sedinta": "ordinară",
    "titlu": "Proiecte de hotarare supuse dezbaterii in sedinta ordinara din 12.08.2026",
    "url": "https://www.primariapantelimon.ro/assets/media0405/Proiecte-de-hotarare-supuse-dezbaterii-in-sedinta-ordinara-din-12.08.2026.pdf",
-   "vazut_la": "2026-11-09"
+   "vazut_la": "2026-11-30"
   },
   {
    "data": "2026-07-08",
@@ -1169,7 +1669,7 @@
    "tip_sedinta": "extraordinară cu convocare de îndată",
    "titlu": "Proiecte supuse aprobarii in sedinta extraordinara cu convocare de indata din data de 08.07.2026",
    "url": "https://www.primariapantelimon.ro/assets/media0405/Proiecte-supuse-aprobarii-in-sedinta-extraordinara-cu-convocare-de-indata-din-data-de-08.07.2026.pdf",
-   "vazut_la": "2026-11-09"
+   "vazut_la": "2026-11-30"
   },
   {
    "data": "2026-06-30",
@@ -1536,7 +2036,7 @@
    "tip_sedinta": "ordinară",
    "titlu": "Proiecte hotarare supuse dezbaterii in sedinta ordina din 30.06.2026",
    "url": "https://www.primariapantelimon.ro/assets/media0405/Proiecte-hotarare-supuse-dezbaterii-in-sedinta-ordina-din-30.06.2026.pdf",
-   "vazut_la": "2026-11-09"
+   "vazut_la": "2026-11-30"
   },
   {
    "data": "2026-06-12",
@@ -1605,7 +2105,7 @@
    "tip_sedinta": "extraordinară cu convocare de îndată",
    "titlu": "Proiecte supuse aprobarii sedinta extraordinara cu convocare de indata din 12.06.2026",
    "url": "https://www.primariapantelimon.ro/assets/media0405/Proiecte-supuse-aprobarii-sedinta-extraordinara-cu-convocare-de-indata-din-12.06.2026.pdf",
-   "vazut_la": "2026-11-09"
+   "vazut_la": "2026-11-30"
   },
   {
    "data": "2026-05-26",
@@ -1680,7 +2180,7 @@
    "tip_sedinta": "extraordinară cu convocare de îndată",
    "titlu": "Proiecte de hotarare supuse aprobarii sedinta extraordinara cu convocare de indata in 26.05.2026",
    "url": "https://www.primariapantelimon.ro/assets/media0405/Proiecte-de-hotarare-supuse-aprobarii-sedinta-extraordinara-cu-convocare-de-indata-in-26.05.2026.pdf",
-   "vazut_la": "2026-11-09"
+   "vazut_la": "2026-11-30"
   },
   {
    "data": "2026-05-19",
@@ -1777,7 +2277,7 @@
    "tip_sedinta": "extraordinară cu convocare de îndată",
    "titlu": "Proiecte de hotarare supuse aprobarii sedinta extraordinara cu convocare de indata in 19.05.2026",
    "url": "https://www.primariapantelimon.ro/assets/media0405/Proiecte-de-hotarare-supuse-aprobarii-sedinta-extraordinara-cu-convocare-de-indata-in-19.05.2026.pdf",
-   "vazut_la": "2026-11-09"
+   "vazut_la": "2026-11-30"
   },
   {
    "data": "2026-05-13",
@@ -1897,7 +2397,7 @@
    "tip_sedinta": "ordinară",
    "titlu": "Proiecte de hotarare supuse aprobarii in sedinta ordinara din data de 13.05.2026 (2)",
    "url": "https://www.primariapantelimon.ro/assets/media0405/Proiecte-de-hotarare-supuse-aprobarii-in-sedinta-ordinara-din-data-de-13.05.2026-2.pdf",
-   "vazut_la": "2026-11-09"
+   "vazut_la": "2026-11-30"
   },
   {
    "data": "2026-05-13",
@@ -2372,7 +2872,7 @@
    "tip_sedinta": "ordinară",
    "titlu": "Proiecte de hotarare supuse aprobarii in sedinta ordinara din data de 13.05.2026",
    "url": "https://www.primariapantelimon.ro/assets/media0405/Proiecte-de-hotarare-supuse-aprobarii-in-sedinta-ordinara-din-data-de-13.05.2026.pdf",
-   "vazut_la": "2026-11-09"
+   "vazut_la": "2026-11-30"
   },
   {
    "data": "2026-04-15",
@@ -2434,7 +2934,7 @@
    "tip_sedinta": "extraordinară cu convocare de îndată",
    "titlu": "Proiecte supuse aprobãrii în ședința extraordinara cu convocare de îndata în 15.04.2026",
    "url": "https://www.primariapantelimon.ro/assets/media0405/Proiecte-supuse-aprobarii-in-sedinta-extraordinara-cu-convocare-de-indata-in-15.04.2026.pdf",
-   "vazut_la": "2026-11-09"
+   "vazut_la": "2026-11-30"
   },
   {
    "data": "2026-03-31",
@@ -2848,7 +3348,7 @@
    "tip_sedinta": "ordinară",
    "titlu": "H.C.L. sedinta ordinara din 31.03.2026",
    "url": "https://www.primariapantelimon.ro/assets/media0405/H.C.L.-sedinta-ordinara-din-31.03.2026.pdf",
-   "vazut_la": "2026-11-09"
+   "vazut_la": "2026-11-30"
   },
   {
    "data": "2026-03-31",
@@ -3275,7 +3775,7 @@
    "tip_sedinta": "ordinară",
    "titlu": "Proiecte supuse aprobării în sedința ordinară 31.03.2026",
    "url": "https://www.primariapantelimon.ro/assets/media0405/Proiecte-supuse-aprobării-sedința-ordinară-31.03.2026.pdf",
-   "vazut_la": "2026-11-09"
+   "vazut_la": "2026-11-30"
   },
   {
    "data": "2026-03-04",
@@ -3301,7 +3801,7 @@
    "tip_sedinta": "extraordinară cu convocare de îndată",
    "titlu": "H.C.L. sedinta exaordinara cu convocare de indata din 04.03.2026",
    "url": "https://www.primariapantelimon.ro/assets/media0405/HCL-sedinta-exaordinara-cu-convocare-de-indata-din-04.03.2026.pdf",
-   "vazut_la": "2026-11-09"
+   "vazut_la": "2026-11-30"
   },
   {
    "data": "2026-03-04",
@@ -3329,7 +3829,7 @@
    "tip_sedinta": "",
    "titlu": "Proiect de hotarare supus aprobarii in sedinta din data de 04.03.2026",
    "url": "https://www.primariapantelimon.ro/assets/media0405/Proiect-de-hotarare-supus-aprobarii-in-sedinta-din-data-de-04.03.2026.pdf",
-   "vazut_la": "2026-11-09"
+   "vazut_la": "2026-11-30"
   },
   {
    "data": "2026-02-25",
@@ -3513,7 +4013,7 @@
    "tip_sedinta": "ordinară",
    "titlu": "Proiecte de hotarare supuse aprobarii sedinta ordinara din 25.02.2026",
    "url": "https://www.primariapantelimon.ro/assets/media0405/Proiecte-de-hotarare-supuse-aprobarii-sedinta-ordinara-din-25.02.2026.pdf",
-   "vazut_la": "2026-11-09"
+   "vazut_la": "2026-11-30"
   },
   {
    "data": "2026-01-28",
@@ -3697,7 +4197,7 @@
    "tip_sedinta": "ordinară",
    "titlu": "Proiecte hotarare supuse aprobarii sedinta ordinara din 28.01.2026",
    "url": "https://www.primariapantelimon.ro/assets/media0405/Proiecte-hotarare-supuse-aprobarii-sedinta-ordinara-din-28.01.2026.pdf",
-   "vazut_la": "2026-11-09"
+   "vazut_la": "2026-11-30"
   },
   {
    "data": "2025-12-22",
@@ -3725,7 +4225,7 @@
    "tip_sedinta": "ordinară cu convocare de îndată",
    "titlu": "H.C.L. sedinta ordinara cu convocare de indata din 22.12.2025",
    "url": "https://www.primariapantelimon.ro/assets/media0405/H.C.L.-sedinta-ordinara-cu-convocare-de-indata-din-22.12.2025.pdf",
-   "vazut_la": "2026-11-09"
+   "vazut_la": "2026-11-30"
   },
   {
    "data": "2025-12-22",
@@ -3753,7 +4253,7 @@
    "tip_sedinta": "extraordinară cu convocare de îndată",
    "titlu": "Proiect de hotarare supus aprobarii in sedinta extraordinara cu convocare de indata din 22.12.2025",
    "url": "https://www.primariapantelimon.ro/assets/media0405/Proiect-de-hotarare-supus-aprobarii-in-sedinta-extraordinara-cu-convocare-de-indata-din-22.12.2025.pdf",
-   "vazut_la": "2026-11-09"
+   "vazut_la": "2026-11-30"
   },
   {
    "data": "2025-12-17",
@@ -4201,7 +4701,7 @@
    "tip_sedinta": "ordinară",
    "titlu": "H.C.L. sedinta ordinara din 17.12.2025",
    "url": "https://www.primariapantelimon.ro/assets/media0405/H.C.L.-sedinta-ordinara-din-17.12.2025.pdf",
-   "vazut_la": "2026-11-09"
+   "vazut_la": "2026-11-30"
   },
   {
    "data": "2025-11-26",
@@ -4251,7 +4751,7 @@
    "tip_sedinta": "extraordinară cu convocare de îndată",
    "titlu": "H.C.L.sedinta extraordinara cu convocare de indata din 26.11.2025",
    "url": "https://www.primariapantelimon.ro/assets/media0405/H.C.L.sedinta-extraordinara-cu-convocare-de-indata-din-26.11.2025.pdf",
-   "vazut_la": "2026-11-09"
+   "vazut_la": "2026-11-30"
   },
   {
    "data": "2025-11-26",
@@ -4301,7 +4801,7 @@
    "tip_sedinta": "extraordinară cu convocare de îndată",
    "titlu": "Proiecte supuse aprobarii in sedinta extraordinara cu convocare de indata din 26.11.2025",
    "url": "https://www.primariapantelimon.ro/assets/media0405/Proiecte-supuse-aprobarii-in-sedinta-extraordinara-cu-convocare-de-indata-din-26.11.2025.pdf",
-   "vazut_la": "2026-11-09"
+   "vazut_la": "2026-11-30"
   },
   {
    "data": "2025-11-26",
@@ -4329,7 +4829,7 @@
    "tip_sedinta": "extraordinară cu convocare de îndată",
    "titlu": "P.V. sedinta extraodinara cu convocare de indata din 26.11.2025",
    "url": "https://www.primariapantelimon.ro/assets/media0405/P.V.-sedinta-extraodinara-cu-convocare-de-indata-din-26.11.2025.pdf",
-   "vazut_la": "2026-11-09"
+   "vazut_la": "2026-11-30"
   },
   {
    "data": "2025-11-21",
@@ -4355,7 +4855,7 @@
    "tip_sedinta": "extraordinară cu convocare de îndată",
    "titlu": "H.C.L.sedinta extraordinara convocare de indata din 21.11.2025",
    "url": "https://www.primariapantelimon.ro/assets/media0405/H.C.L.sedinta-extraordinara-convocare-de-indata-din-21.11.2025.pdf",
-   "vazut_la": "2026-11-09"
+   "vazut_la": "2026-11-30"
   },
   {
    "data": "2025-11-21",
@@ -4381,7 +4881,7 @@
    "tip_sedinta": "extraordinară cu convocare de îndată",
    "titlu": "Proiect hotarare supus aprobarii in sedinta extraordinara cu convocare de indata din 21.11.2025",
    "url": "https://www.primariapantelimon.ro/assets/media0405/Proiect-hotarare-supus-aprobarii-in-sedinta-extraordinara-cu-convocare-de-indata-din-21.11.2025.pdf",
-   "vazut_la": "2026-11-09"
+   "vazut_la": "2026-11-30"
   },
   {
    "data": "2025-11-21",
@@ -4409,7 +4909,7 @@
    "tip_sedinta": "extraordinară cu convocare de îndată",
    "titlu": "P.V. sedinta extraodinara cu convocare de indata din 21.11.2025",
    "url": "https://www.primariapantelimon.ro/assets/media0405/P.V.-sedinta-extraodinara-cu-convocare-de-indata-din-21.11.2025.pdf",
-   "vazut_la": "2026-11-09"
+   "vazut_la": "2026-11-30"
   },
   {
    "data": "2025-11-19",
@@ -4536,7 +5036,7 @@
    "tip_sedinta": "ordinară",
    "titlu": "H.C.L.sedinta ordinara din data de 19.11.2025",
    "url": "https://www.primariapantelimon.ro/assets/media0405/H.C.L.sedinta-ordinara-din-data-de-19.11.2025.pdf",
-   "vazut_la": "2026-11-09"
+   "vazut_la": "2026-11-30"
   },
   {
    "data": "2025-11-19",
@@ -4665,7 +5165,7 @@
    "tip_sedinta": "ordinară",
    "titlu": "Proiecte supuse aprobarii in sedinta ordinara 19.11.2025",
    "url": "https://www.primariapantelimon.ro/assets/media0405/Proiecte-supuse-aprobarii-in-sedinta-ordinara-19.11.2025.pdf",
-   "vazut_la": "2026-11-09"
+   "vazut_la": "2026-11-30"
   },
   {
    "data": "2025-11-19",
@@ -4693,7 +5193,7 @@
    "tip_sedinta": "ordinară",
    "titlu": "P.V. sedinta ordinara din data de 19.11.2025",
    "url": "https://www.primariapantelimon.ro/assets/media0405/P.V.-sedinta-ordinara-din-data-de-19.11.2025.pdf",
-   "vazut_la": "2026-11-09"
+   "vazut_la": "2026-11-30"
   },
   {
    "data": "2025-10-30",
@@ -5036,7 +5536,7 @@
    "tip_sedinta": "ordinară",
    "titlu": "H.C.L. sedinta ordinara din 30.10.2025 (II)",
    "url": "https://www.primariapantelimon.ro/assets/media0405/H.C.L.-sedinta-ordinara-din-30.10.2025-1.pdf",
-   "vazut_la": "2026-11-09"
+   "vazut_la": "2026-11-30"
   },
   {
    "data": "2025-10-30",
@@ -5210,7 +5710,7 @@
    "tip_sedinta": "ordinară",
    "titlu": "H.C.L. sedinta ordinara din 30.10.2025 (I)",
    "url": "https://www.primariapantelimon.ro/assets/media0405/H.C.L.-sedinta-ordinara-din-30.10.2025.pdf",
-   "vazut_la": "2026-11-09"
+   "vazut_la": "2026-11-30"
   },
   {
    "data": "2025-10-30",
@@ -5567,7 +6067,7 @@
    "tip_sedinta": "ordinară",
    "titlu": "Proiecte de hotarare supuse aprobarii in sedinta ordinara din 30.10.2025",
    "url": "https://www.primariapantelimon.ro/assets/media0405/Proiecte-de-hotarare-supuse-aprobarii-in-sedinta-ordinara-din-30.10.2025.pdf",
-   "vazut_la": "2026-11-09"
+   "vazut_la": "2026-11-30"
   },
   {
    "data": "2025-10-30",
@@ -5594,7 +6094,7 @@
    "tip_sedinta": "ordinară",
    "titlu": "P.V. sedinta ordinara din 30.10.2025",
    "url": "https://www.primariapantelimon.ro/assets/media0405/P.V.-sedinta-ordinara-din-30.10.2025.pdf",
-   "vazut_la": "2026-11-09"
+   "vazut_la": "2026-11-30"
   },
   {
    "data": "2025-09-30",
@@ -5919,7 +6419,7 @@
    "tip_sedinta": "ordinară",
    "titlu": "H.C.L. sedinta ordinara din 30.09.2025",
    "url": "https://www.primariapantelimon.ro/assets/media0405/H.C.L.-sedinta-ordinara-din-30.09.2025.pdf",
-   "vazut_la": "2026-11-09"
+   "vazut_la": "2026-11-30"
   },
   {
    "data": "2025-09-24",
@@ -5952,7 +6452,7 @@
    "tip_sedinta": "",
    "titlu": "H.C.L. nr.126 din 24.09.2025",
    "url": "https://www.primariapantelimon.ro/assets/media0405/H.C.L.-nr.126-din-24.09.2025.pdf",
-   "vazut_la": "2026-11-09"
+   "vazut_la": "2026-11-30"
   },
   {
    "data": "2025-09-24",
@@ -5978,7 +6478,7 @@
    "tip_sedinta": "extraordinară cu convocare de îndată",
    "titlu": "Proiect hotarare supus aprobarii in sedinta extraordinara cu convocare de indata in 24.09.2025",
    "url": "https://www.primariapantelimon.ro/assets/media0405/Proiect-hotarare-supus-aprobarii-in-sedinta-extraordinara-cu-convocare-de-indata-in-24.09.2025.pdf",
-   "vazut_la": "2026-11-09"
+   "vazut_la": "2026-11-30"
   },
   {
    "data": "2025-09-24",
@@ -6006,7 +6506,7 @@
    "tip_sedinta": "extraordinară cu convocare de îndată",
    "titlu": "P.V. sedinta extraordinara cu convocare de indata din data de 24.09.2025",
    "url": "https://www.primariapantelimon.ro/assets/media0405/P.V.-sedinta-extraordinara-cu-convocare-de-indata-din-data-de-24.09.2025.pdf",
-   "vazut_la": "2026-11-09"
+   "vazut_la": "2026-11-30"
   },
   {
    "data": "2025-09-12",
@@ -6063,7 +6563,7 @@
    "tip_sedinta": "extraordinară cu convocare de îndată",
    "titlu": "H.C.L.sedinta extraordinara cu convocare de indata din 12.09.2025",
    "url": "https://www.primariapantelimon.ro/assets/media0405/H.C.L.sedinta-extraordinara-cu-convocare-de-indata-din-12.09.2025.pdf",
-   "vazut_la": "2026-11-09"
+   "vazut_la": "2026-11-30"
   },
   {
    "data": "2025-09-12",
@@ -6126,7 +6626,7 @@
    "tip_sedinta": "extraordinară cu convocare de îndată",
    "titlu": "Proiecte de hotarare supuse aprobarii in sedinta extraordinara cu convocare de indata din 12.09.2025",
    "url": "https://www.primariapantelimon.ro/assets/media0405/Proiecte-de-hotarare-supuse-aprobarii-in-sedinta-extraordinara-cu-convocare-de-indata-din-12.09.2025.pdf",
-   "vazut_la": "2026-11-09"
+   "vazut_la": "2026-11-30"
   },
   {
    "data": "2025-09-12",
@@ -6152,7 +6652,7 @@
    "tip_sedinta": "extraordinară",
    "titlu": "P.V. sedinta extraordinara din 12.09.2025",
    "url": "https://www.primariapantelimon.ro/assets/media0405/P.V.-sedinta-extraordinara-din-12.09.2025.pdf",
-   "vazut_la": "2026-11-09"
+   "vazut_la": "2026-11-30"
   },
   {
    "data": "2025-08-27",
@@ -6319,7 +6819,7 @@
    "tip_sedinta": "ordinară",
    "titlu": "H.C.L. sedinta ordinara 27.08.2025",
    "url": "https://www.primariapantelimon.ro/assets/media0405/H.C.L.-sedinta-ordinara-27.08.2025.pdf",
-   "vazut_la": "2026-11-09"
+   "vazut_la": "2026-11-30"
   },
   {
    "data": "2025-08-27",
@@ -6511,7 +7011,7 @@
    "tip_sedinta": "",
    "titlu": "Proiecte de hotarare supuse aprobarii in sedinta din 27.08.2025",
    "url": "https://www.primariapantelimon.ro/assets/media0405/Proiecte-de-hotarare-supuse-aprobarii-in-sedinta-din-27.08.2025.pdf",
-   "vazut_la": "2026-11-09"
+   "vazut_la": "2026-11-30"
   },
   {
    "data": "2025-08-27",
@@ -6537,7 +7037,7 @@
    "tip_sedinta": "ordinară",
    "titlu": "P.V. sedinta ordinara din 27.08.2025",
    "url": "https://www.primariapantelimon.ro/assets/media0405/P.V.-sedinta-ordinara-din-27.08.2025.pdf",
-   "vazut_la": "2026-11-09"
+   "vazut_la": "2026-11-30"
   },
   {
    "data": "2025-08-18",
@@ -6584,7 +7084,7 @@
    "tip_sedinta": "extraordinară cu convocare de îndată",
    "titlu": "H.C.L. sedinta extraordinara cu convocare de indata 18.08.2025",
    "url": "https://www.primariapantelimon.ro/assets/media0405/H.C.L.-sedinta-extraordinara-cu-convocare-de-indata-18.08.2025.pdf",
-   "vazut_la": "2026-11-09"
+   "vazut_la": "2026-11-30"
   },
   {
    "data": "2025-08-18",
@@ -6610,7 +7110,7 @@
    "tip_sedinta": "extraordinară cu convocare de îndată",
    "titlu": "Proiect supus dezbaterii in sedinta extraordinara cu convocare de indata 18.08.2025",
    "url": "https://www.primariapantelimon.ro/assets/media0405/Proiect-supus-dezbaterii-in-sedinta-extraordinara-cu-convocare-de-indata-18.08.2025.pdf",
-   "vazut_la": "2026-11-09"
+   "vazut_la": "2026-11-30"
   },
   {
    "data": "2025-08-18",
@@ -6633,7 +7133,7 @@
    "tip_sedinta": "extraordinară cu convocare de îndată",
    "titlu": "P.V. sedinta extraordinara cu convocare de indata 18.08.2025",
    "url": "https://www.primariapantelimon.ro/assets/media0405/P.V.-sedinta-extraordinara-cu-convocare-de-indata-18.08.2025-1.pdf",
-   "vazut_la": "2026-11-09"
+   "vazut_la": "2026-11-30"
   },
   {
    "data": "2025-08-18",
@@ -6647,7 +7147,7 @@
    "tip_sedinta": "extraordinară cu convocare de îndată",
    "titlu": "P.V. sedinta extraordinara cu convocare de indata 18.08.2025",
    "url": "https://www.primariapantelimon.ro/assets/media0405/P.V.-sedinta-extraordinara-cu-convocare-de-indata-18.08.2025.pdf",
-   "vazut_la": "2026-11-09"
+   "vazut_la": "2026-11-30"
   },
   {
    "data": "2025-07-30",
@@ -6959,7 +7459,7 @@
    "tip_sedinta": "ordinară",
    "titlu": "H.C.L.Pantelimon sedinta ordinara 30.07.2025",
    "url": "https://www.primariapantelimon.ro/assets/media0405/H.C.L.Pantelimon-sedinta-ordinara-30.07.2025.pdf",
-   "vazut_la": "2026-11-09"
+   "vazut_la": "2026-11-30"
   },
   {
    "data": "2025-07-30",
@@ -7255,7 +7755,7 @@
    "tip_sedinta": "ordinară",
    "titlu": "Proiecte hotarare supuse aprobarii sedinta ordinara 30.07.2025",
    "url": "https://www.primariapantelimon.ro/assets/media0405/Proiecte-hotarare-supuse-aprobarii-sedinta-ordinara-30.07.2025.pdf",
-   "vazut_la": "2026-11-09"
+   "vazut_la": "2026-11-30"
   },
   {
    "data": "2025-07-30",
@@ -7285,7 +7785,7 @@
    "tip_sedinta": "ordinară",
    "titlu": "P.V. sedinta ordinara din 30.07.2025",
    "url": "https://www.primariapantelimon.ro/assets/media0405/P.V.-sedinta-ordinara-din-30.07.2025.pdf",
-   "vazut_la": "2026-11-09"
+   "vazut_la": "2026-11-30"
   },
   {
    "data": "2025-06-25",
@@ -7339,7 +7839,7 @@
    "tip_sedinta": "ordinară",
    "titlu": "HCL sedinta ordinara 25.06.2025",
    "url": "https://www.primariapantelimon.ro/assets/media0405/HCL-sedinta-ordinara-25.06.2025.pdf",
-   "vazut_la": "2026-11-09"
+   "vazut_la": "2026-11-30"
   },
   {
    "data": "2025-06-25",
@@ -7381,7 +7881,7 @@
    "tip_sedinta": "ordinară",
    "titlu": "Proiecte hotarare supuse aprobarii in sedinta ordinara 25.06.2025",
    "url": "https://www.primariapantelimon.ro/assets/media0405/Proiecte-hotarare-supuse-aprobarii-in-sedinta-ordinara-25.06.2025-1.pdf",
-   "vazut_la": "2026-11-09"
+   "vazut_la": "2026-11-30"
   },
   {
    "data": "2025-06-25",
@@ -7409,7 +7909,7 @@
    "tip_sedinta": "ordinară",
    "titlu": "P.V. sedinta ordinara 25.06.2025",
    "url": "https://www.primariapantelimon.ro/assets/media0405/P.V.-sedinta-ordinara-25.06.2025.pdf",
-   "vazut_la": "2026-11-09"
+   "vazut_la": "2026-11-30"
   },
   {
    "data": "2025-05-29",
@@ -7680,7 +8180,7 @@
    "tip_sedinta": "ordinară",
    "titlu": "H.C.L. sedinta ordinara din 29.05.2025",
    "url": "https://www.primariapantelimon.ro/assets/media0405/H.C.L.-sedinta-ordinara-din-29.05.2025.pdf",
-   "vazut_la": "2026-11-09"
+   "vazut_la": "2026-11-30"
   },
   {
    "data": "2025-05-29",
@@ -7906,7 +8406,7 @@
    "tip_sedinta": "ordinară",
    "titlu": "Proiecte de hotarare supuse dezbaterii in sedinta ordinara din 29.05.2025",
    "url": "https://www.primariapantelimon.ro/assets/media0405/Proiecte-de-hotarare-supuse-dezbaterii-in-sedinta-ordinara-din-29.05.2025.pdf",
-   "vazut_la": "2026-11-09"
+   "vazut_la": "2026-11-30"
   },
   {
    "data": "2025-05-29",
@@ -7932,7 +8432,7 @@
    "tip_sedinta": "ordinară",
    "titlu": "P.V. sedinta ordinara din 29.05.2025",
    "url": "https://www.primariapantelimon.ro/assets/media0405/P.V.-sedinta-ordinara-din-29.05.2025.pdf",
-   "vazut_la": "2026-11-09"
+   "vazut_la": "2026-11-30"
   },
   {
    "data": "2025-05-08",
@@ -8024,7 +8524,7 @@
    "tip_sedinta": "extraordinară cu convocare de îndată",
    "titlu": "H.C.L. sedinta cu convocare sedinta extraordinara cu convocare de indata di",
    "url": "https://www.primariapantelimon.ro/assets/media0405/H.C.L.-sedinta-cu-convocare-sedinta-extraordinara-cu-convocare-de-indata-din-08.05.2025.pdf",
-   "vazut_la": "2026-11-09"
+   "vazut_la": "2026-11-30"
   },
   {
    "data": "2025-05-08",
@@ -8109,7 +8609,7 @@
    "tip_sedinta": "extraordinară cu convocare de îndată",
    "titlu": "Proiecte supuse dezbaterii in sedinta cu convocare sedinta extraordinara cu convocare de indata din 08.05.2025",
    "url": "https://www.primariapantelimon.ro/assets/media0405/Proiecte-supuse-dezbaterii-in-sedinta-cu-convocare-sedinta-extraordinara-cu-convocare-de-indata-din-08.05.2025.pdf",
-   "vazut_la": "2026-11-09"
+   "vazut_la": "2026-11-30"
   },
   {
    "data": "2025-05-08",
@@ -8139,7 +8639,7 @@
    "tip_sedinta": "extraordinară cu convocare de îndată",
    "titlu": "P.V. sedinta cu convocare sedinta extraordinara cu convocare de indata din 08.05.2025",
    "url": "https://www.primariapantelimon.ro/assets/media0405/P.V.-sedinta-cu-convocare-sedinta-extraordinara-cu-convocare-de-indata-din-08.05.2025.pdf",
-   "vazut_la": "2026-11-09"
+   "vazut_la": "2026-11-30"
   },
   {
    "data": "2025-04-15",
@@ -8303,7 +8803,7 @@
    "tip_sedinta": "extraordinară cu convocare de îndată",
    "titlu": "H.C.L. sedinta extraordinara cu convocare de indata din 15.04.2025",
    "url": "https://www.primariapantelimon.ro/assets/media0405/H.C.L.-sedinta-extraordinara-cu-convocare-de-indata-din-15.04.2025-1.pdf",
-   "vazut_la": "2026-11-09"
+   "vazut_la": "2026-11-30"
   },
   {
    "data": "2025-04-15",
@@ -8485,7 +8985,7 @@
    "tip_sedinta": "extraordinară cu convocare de îndată",
    "titlu": "Proiecte supuse aprobarii sedinta extraordinara convocare de indata 15.04.2025",
    "url": "https://www.primariapantelimon.ro/assets/media0405/Proiecte-supuse-aprobarii-sedinta-extraordinara-convocare-de-indata-15.04.2025.pdf",
-   "vazut_la": "2026-11-09"
+   "vazut_la": "2026-11-30"
   },
   {
    "data": "2025-04-15",
@@ -8513,7 +9013,7 @@
    "tip_sedinta": "extraordinară cu convocare de îndată",
    "titlu": "P.V. sedinta extraordinara convocare de indata 15.04.2025",
    "url": "https://www.primariapantelimon.ro/assets/media0405/P.V.-sedinta-extraordinara-convocare-de-indata-15.04.2025.pdf",
-   "vazut_la": "2026-11-09"
+   "vazut_la": "2026-11-30"
   },
   {
    "data": "2025-03-26",
@@ -8667,7 +9167,7 @@
    "tip_sedinta": "ordinară",
    "titlu": "H.C.L.Pantelimon sedinta ordinara din data de 26.03.2025",
    "url": "https://www.primariapantelimon.ro/assets/media0405/H.C.L.Pantelimon-sedinta-ordinara-din-data-de-26.03.2025.pdf",
-   "vazut_la": "2026-11-09"
+   "vazut_la": "2026-11-30"
   },
   {
    "data": "2025-03-26",
@@ -8850,7 +9350,7 @@
    "tip_sedinta": "ordinară",
    "titlu": "Proiecte supuse aprobarii in sedinta ordinara in data de 26.03.2025",
    "url": "https://www.primariapantelimon.ro/assets/media0405/Proiecte-supuse-aprobarii-in-sedinta-ordinara-in-data-de-26.03.2025.pdf",
-   "vazut_la": "2026-11-09"
+   "vazut_la": "2026-11-30"
   },
   {
    "data": "2025-03-26",
@@ -8878,7 +9378,7 @@
    "tip_sedinta": "ordinară",
    "titlu": "P.V. sedinta ordinara din data de 26.03.2025",
    "url": "https://www.primariapantelimon.ro/assets/media0405/P.V.-sedinta-ordinara-din-data-de-26.03.2025-1.pdf",
-   "vazut_la": "2026-11-09"
+   "vazut_la": "2026-11-30"
   },
   {
    "data": "2025-02-26",
@@ -9160,7 +9660,7 @@
    "tip_sedinta": "ordinară",
    "titlu": "H.C.L. sedinta ordinara din 26.02.2025",
    "url": "https://www.primariapantelimon.ro/assets/media0405/H.C.L.-sedinta-ordinara-din-26.02.2025.pdf",
-   "vazut_la": "2026-11-09"
+   "vazut_la": "2026-11-30"
   },
   {
    "data": "2025-02-26",
@@ -9453,7 +9953,7 @@
    "tip_sedinta": "ordinară",
    "titlu": "Proiecte de hotarare supuse aprobarii in sedinta ordinara din 26.02.2025",
    "url": "https://www.primariapantelimon.ro/assets/media0405/Proiecte-de-hotarare-supuse-aprobarii-in-sedinta-ordinara-din-26.02.2025.pdf",
-   "vazut_la": "2026-11-09"
+   "vazut_la": "2026-11-30"
   },
   {
    "data": "2025-02-26",
@@ -9484,7 +9984,7 @@
    "tip_sedinta": "ordinară",
    "titlu": "P.V. sedinta ordinara 26.02.2025",
    "url": "https://www.primariapantelimon.ro/assets/media0405/P.V.-sedinta-ordinara-26.02.2025.pdf",
-   "vazut_la": "2026-11-09"
+   "vazut_la": "2026-11-30"
   },
   {
    "data": "2025-01-29",
@@ -9710,7 +10210,7 @@
    "tip_sedinta": "ordinară",
    "titlu": "H.C.L. sedinta ordinara din 29.01.2025",
    "url": "https://www.primariapantelimon.ro/assets/media0405/H.C.L.-sedinta-ordinara-din-29.01.2025.pdf",
-   "vazut_la": "2026-11-09"
+   "vazut_la": "2026-11-30"
   },
   {
    "data": "2025-01-29",
@@ -9896,7 +10396,7 @@
    "tip_sedinta": "ordinară",
    "titlu": "Proiecte supuse aprobarii in sedinta ordinara din 29.01.2025",
    "url": "https://www.primariapantelimon.ro/assets/media0405/Proiecte-supuse-aprobarii-in-sedinta-ordinara-din-29.01.2025.pdf",
-   "vazut_la": "2026-11-09"
+   "vazut_la": "2026-11-30"
   },
   {
    "data": "2025-01-29",
@@ -9922,16 +10422,16 @@
    "tip_sedinta": "ordinară",
    "titlu": "P.V. sedinta ordinara din 29.01.2025",
    "url": "https://www.primariapantelimon.ro/assets/media0405/P.V.-sedinta-ordinara-din-29.01.2025.pdf",
-   "vazut_la": "2026-11-09"
+   "vazut_la": "2026-11-30"
   }
  ],
  "ultima_rulare": {
-  "documente_pe_site": 73,
+  "documente_pe_site": 76,
   "furnizor": "anthropic",
   "ocr": true,
   "surse_fara_raspuns": 0,
-  "tokeni_iesire": 0,
-  "tokeni_intrare": 0
+  "tokeni_iesire": 9524,
+  "tokeni_intrare": 119781
  },
  "versiune": 1
 }
