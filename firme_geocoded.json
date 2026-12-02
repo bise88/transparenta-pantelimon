@@ -245,8 +245,8 @@
     "adresa": "MUNICIPIUL BUCUREŞTI, SECTOR 2, SOS. PANTELIMON, NR.450",
     "lat": 44.459585,
     "lng": 26.130345,
-    "valoare": 63259.7,
-    "nr_contracte": 36,
+    "valoare": 66891.02,
+    "nr_contracte": 37,
     "slug": "auto-marcus-grup-sa"
   },
   {
@@ -275,8 +275,8 @@
     "adresa": "JUD. CĂLĂRAŞI, ORŞ. LEHLIU-GARĂ, STR. NICOLAE TITULESCU, NR.2",
     "lat": 44.439839,
     "lng": 26.851534,
-    "valoare": 1216430.0,
-    "nr_contracte": 5,
+    "valoare": 1486280.0,
+    "nr_contracte": 6,
     "slug": "gemco-trade-srl"
   },
   {
@@ -582,7 +582,7 @@
   {
     "name": "ZIARUL SEMNAL ENTERPRISES SRL",
     "cif": "36352016",
-    "adresa": "MUNICIPIUL BUCUREŞTI, SECTOR 1, STR AVIONULUI, NR.26, BIROUL B, ET.1",
+    "adresa": "MUNICIPIUL BUCUREŞTI, SECTOR 1, STR LĂMÂIULUI, NR.4, CAMERA NR.1",
     "lat": 44.487945,
     "lng": 26.050155,
     "valoare": 96000.0,
@@ -715,8 +715,8 @@
     "adresa": "JUD. ILFOV, SAT PANTELIMON ORŞ. PANTELIMON, BLD. BIRUINŢEI, NR.227, CAMERA 2, ET.P",
     "lat": 44.451879,
     "lng": 26.203556,
-    "valoare": 16980.44,
-    "nr_contracte": 6,
+    "valoare": 17755.27,
+    "nr_contracte": 7,
     "slug": "onedia-car-service-srl"
   },
   {
@@ -833,8 +833,8 @@
     "name": "OPIUM OFFICE CONSULTING S.R.L.",
     "cif": "32265200",
     "adresa": "JUD. ILFOV, SAT 1 DECEMBRIE COM. 1 DECEMBRIE, STR. 13, NR.18",
-    "lat": 44.495934,
-    "lng": 26.174623,
+    "lat": 44.495849,
+    "lng": 26.174806,
     "valoare": 4500.0,
     "nr_contracte": 1,
     "slug": "opium-office-consulting-srl"
@@ -883,8 +883,8 @@
     "name": "STANGER DESIGN S.R.L.",
     "cif": "40412167",
     "adresa": "JUD. CĂLĂRAŞI, MUN. CĂLĂRAŞI, PRL. BUCUREŞTI, NR.24, BL.M19, SC.2, ET.3, AP.6",
-    "lat": 44.213586,
-    "lng": 27.302916,
+    "lat": 44.190311,
+    "lng": 27.338525,
     "valoare": 115500.0,
     "nr_contracte": 1,
     "slug": "stanger-design-srl"
@@ -1535,8 +1535,8 @@
     "adresa": "JUD. CĂLĂRAŞI, ORŞ. FUNDULEA, STR. ROZELOR, NR.15, CAMERA 1, ET.PARTER",
     "lat": 44.468369,
     "lng": 26.50968,
-    "valoare": 5150.17,
-    "nr_contracte": 3,
+    "valoare": 7455.95,
+    "nr_contracte": 4,
     "slug": "gdm-repair-srl"
   },
   {
@@ -1565,8 +1565,8 @@
     "adresa": "JUD. ILFOV, SAT BRĂNEŞTI COM. BRĂNEŞTI, STR. I.C. BRĂTIANU, NR.36, CAMERA NR. 1",
     "lat": 44.457562,
     "lng": 26.33501,
-    "valoare": 1069270.0,
-    "nr_contracte": 3,
+    "valoare": 1132790.0,
+    "nr_contracte": 4,
     "slug": "green-space-art-srl"
   },
   {
@@ -1643,8 +1643,8 @@
     "name": "SELGROS CASH & CARRY SRL",
     "cif": "11805367",
     "adresa": "JUD. BRAŞOV, MUN. BRAŞOV, CAL. BUCUREŞTI, NR.231",
-    "lat": 45.650194,
-    "lng": 25.616718,
+    "lat": 45.647901,
+    "lng": 25.619439,
     "valoare": 9449.72,
     "nr_contracte": 3,
     "slug": "selgros-cash-carry-srl"
@@ -1982,9 +1982,9 @@
   {
     "name": "DIABLOS GROUP IT SRL",
     "cif": "31021267",
-    "adresa": "MUNICIPIUL BUCUREŞTI, SECTOR 5, STR ECHINOCŢIULUI, NR.80",
-    "lat": 44.405054,
-    "lng": 26.071651,
+    "adresa": "MUNICIPIUL BUCUREŞTI, SECTOR 2, STR ANTON HOLBAN, NR.6, BL.YACHT KID, SC.CORPUL B, ET.6, AP.B.6.2",
+    "lat": 44.459585,
+    "lng": 26.130345,
     "valoare": 996.45,
     "nr_contracte": 2,
     "slug": "diablos-group-it-srl"
@@ -1993,8 +1993,8 @@
     "name": "BET AUTO SERVICE FUNDENI SRL",
     "cif": "27987613",
     "adresa": "JUD. ILFOV, SAT FUNDENI COM. DOBROEŞTI, DRM. GĂRII, NR.8, TEREN IN SUPRAFATA DE 600 MP SI CONSTRUCTIE P+1E",
-    "lat": 44.457952,
-    "lng": 26.162859,
+    "lat": 44.470278,
+    "lng": 26.176246,
     "valoare": 3050.0,
     "nr_contracte": 1,
     "slug": "bet-auto-service-fundeni-srl"
@@ -2218,5 +2218,45 @@
     "valoare": 2995.0,
     "nr_contracte": 1,
     "slug": "gemcard-services-srl"
+  },
+  {
+    "name": "ROMA BUILDING CONSULTING S.R.L.",
+    "cif": "51059177",
+    "adresa": "JUD. ILFOV, SAT FUNDENI COM. DOBROEŞTI, STR. DOINEI, NR.90, CAM 1, ET.2, AP.6",
+    "lat": 44.457455,
+    "lng": 26.16276,
+    "valoare": 240000.0,
+    "nr_contracte": 1,
+    "slug": "roma-building-consulting-srl"
+  },
+  {
+    "name": "L.D.M. CONSULTING SRL",
+    "cif": "17917076",
+    "adresa": "JUD. BRAŞOV, SAT CRISTIAN COM. CRISTIAN, STR. LUNGĂ, NR.165, AP.CAM. 4",
+    "lat": 45.627294,
+    "lng": 25.488357,
+    "valoare": 120000.0,
+    "nr_contracte": 1,
+    "slug": "ldm-consulting-srl"
+  },
+  {
+    "name": "JUST TOP OFFICE S.R.L.",
+    "cif": "44958081",
+    "adresa": "JUD. ILFOV, ORŞ. POPEŞTI-LEORDENI, ŞOS. OLTENIŢEI, NR.17K, MANSARDA, CAMERA 1, BL.5, AP.22",
+    "lat": 44.379538,
+    "lng": 26.168322,
+    "valoare": 813.0,
+    "nr_contracte": 1,
+    "slug": "just-top-office-srl"
+  },
+  {
+    "name": "GSIG PROIECT S.R.L.",
+    "cif": "47164662",
+    "adresa": "MUNICIPIUL BUCUREŞTI, SECTOR 3, STR EUFROSINA POPESCU, NR.61, PARTER. BIROU 2, BL.T3, SC.1, AP.73",
+    "lat": 44.418284,
+    "lng": 26.165099,
+    "valoare": 30000.0,
+    "nr_contracte": 1,
+    "slug": "gsig-proiect-srl"
   }
 ]

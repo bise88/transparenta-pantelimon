@@ -1,7 +1,7 @@
 {
-  "data_curenta": "2026-11-23T14:21:53.742294",
-  "data_anterioara": "2026-11-15T12:54:33.511363",
-  "nereguli_noi": 3,
+  "data_curenta": "2026-12-02T00:04:05.264570",
+  "data_anterioara": "2026-11-23T14:22:25.663871",
+  "nereguli_noi": 8,
   "nereguli_rezolvate": 0,
   "scor_transparenta": 19,
   "top_noi": [
@@ -12,14 +12,14 @@
     },
     {
       "titlu": "Un singur ofertant raportat în date",
-      "severitate": "MEDIU",
+      "severitate": "MAJOR",
       "index": 2
     },
     {
-      "titlu": "Semnal statistic: valoare contractuală rotundă",
-      "severitate": "MEDIU",
+      "titlu": "Semnal: valoare aproape de prag",
+      "severitate": "MAJOR",
       "index": 3
     }
   ],
-  "date_seap_pana_la": "2026-11-23"
+  "date_seap_pana_la": "2026-11-27"
 }

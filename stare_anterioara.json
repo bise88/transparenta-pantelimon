@@ -93,6 +93,8 @@
     "achizitie-directa-2026-123105932_OFERTANT_UNIC",
     "contract-2026-1083148110_OFERTANT_UNIC",
     "achizitie-directa-2026-123539683_OFERTANT_UNIC",
+    "achizitie-directa-2026-123567778_OFERTANT_UNIC",
+    "achizitie-directa-2026-123570031_OFERTANT_UNIC",
     "achizitie-directa-2025-51666_APROAPE_DE_PRAG",
     "achizitie-directa-2025-69059_APROAPE_DE_PRAG",
     "achizitie-directa-2025-79099_APROAPE_DE_PRAG",
@@ -118,6 +120,7 @@
     "achizitie-directa-2026-122394489_APROAPE_DE_PRAG",
     "achizitie-directa-2026-122775877_APROAPE_DE_PRAG",
     "achizitie-directa-2026-123004819_APROAPE_DE_PRAG",
+    "achizitie-directa-2026-123570031_APROAPE_DE_PRAG",
     "contract-2024-1081313510,contract-2024-1081313570,contract-2026-181042_CONTRACTE_CONSECUTIVE",
     "achizitie-directa-2025-249717,achizitie-directa-2025-338857,achizitie-directa-2025-355688_CONTRACTE_CONSECUTIVE",
     "achizitie-directa-2026-337092,achizitie-directa-2026-355882,achizitie-directa-2026-384386_CONTRACTE_CONSECUTIVE",
@@ -298,6 +301,9 @@
     "achizitie-directa-2026-123432973_OFERTANT_UNIC",
     "achizitie-directa-2026-123474885_OFERTANT_UNIC",
     "achizitie-directa-2026-123530925_OFERTANT_UNIC",
+    "achizitie-directa-2026-123569796_OFERTANT_UNIC",
+    "achizitie-directa-2026-123612348_OFERTANT_UNIC",
+    "achizitie-directa-2026-123617832_OFERTANT_UNIC",
     "contract-2025-79964_CRESTERE_BRUSCA_VALOARE",
     "achizitie-directa-2025-343418_CRESTERE_BRUSCA_VALOARE",
     "achizitie-directa-2026-122827446_CRESTERE_BRUSCA_VALOARE",
@@ -360,6 +366,8 @@
     "achizitie-directa-2026-123432973_VALOARE_ROTUNDA_SUSPECTA",
     "achizitie-directa-2026-123474885_VALOARE_ROTUNDA_SUSPECTA",
     "achizitie-directa-2026-123539683_VALOARE_ROTUNDA_SUSPECTA",
+    "achizitie-directa-2026-123567778_VALOARE_ROTUNDA_SUSPECTA",
+    "achizitie-directa-2026-123569796_VALOARE_ROTUNDA_SUSPECTA",
     "_VALORI_IDENTICE_ACEEASI_ZI",
     "_BURST_CONTRACTE"
   ],
@@ -1147,9 +1155,18 @@
     "achizitie-directa-2026-123543957",
     "achizitie-directa-2026-123544464",
     "achizitie-directa-2026-123554864",
-    "achizitie-directa-2026-123559784"
+    "achizitie-directa-2026-123559784",
+    "achizitie-directa-2026-123562014",
+    "achizitie-directa-2026-123567778",
+    "achizitie-directa-2026-123569796",
+    "achizitie-directa-2026-123570031",
+    "achizitie-directa-2026-123588853",
+    "achizitie-directa-2026-123604949",
+    "achizitie-directa-2026-123605864",
+    "achizitie-directa-2026-123612348",
+    "achizitie-directa-2026-123617832"
   ],
   "hcl_urls_vazute": [],
-  "data_ultima_rulare": "2026-11-23T14:22:25.663871",
-  "total_flags": 362
+  "data_ultima_rulare": "2026-12-02T00:04:36.958897",
+  "total_flags": 370
 }
