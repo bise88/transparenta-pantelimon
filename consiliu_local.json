@@ -1,6 +1,88 @@
 {
- "actualizat_la": "2026-12-07T20:16",
+ "actualizat_la": "2026-12-15T02:48",
  "documente": [
+  {
+   "data": "2026-12-10",
+   "etag": "\"585cdd-662329583e481\"",
+   "hotarari": [
+    {
+     "cine_e_afectat": "Locuitorii din zona Tractorului și UAT Oraș Pantelimon",
+     "data": "2026-12-09",
+     "fara_anexe": false,
+     "generat_la": "2026-12-15",
+     "model": "claude-haiku-5-5",
+     "nr": 265,
+     "obiect": "Participarea UAT Pantelimon la un program de apă și canalizare finanțat din Fondul pentru mediu, pentru extinderea rețelelor în zona Tractorului",
+     "pagina": 1,
+     "pagini": 2,
+     "rezumat": "Proiectul propune aprobarea participării orașului Pantelimon la programul de finanțare pentru extinderea rețelelor de canalizare menajeră și apă potabilă în zona Tractorului. Valoarea totală a investiției este de 16.329.804,60 lei, iar orașul ar avea o contribuție proprie de 1.844.825,40 lei, reprezentând 13% din cheltuielile eligibile. Primarul ar fi împuternicit să semneze contractul de finanțare nerambursabilă cu Administrația Fondului pentru Mediu.",
+     "stare": "rezumat",
+     "sume": [
+      "16.329.804,60 lei",
+      "1.844.825,40 lei"
+     ]
+    },
+    {
+     "cine_e_afectat": "Locuitorii din zona Tractorului, din orașul Pantelimon, beneficiari ai rețelelor de canalizare și apă potabilă",
+     "data": "2026-12-09",
+     "fara_anexe": false,
+     "generat_la": "2026-12-15",
+     "model": "claude-haiku-5-5",
+     "nr": 266,
+     "obiect": "Modificarea indicatorilor tehnico-economici ai obiectivului de investiții „Extindere rețele de canalizare menajeră și apă potabilă în zona Tractorului, UM”",
+     "pagina": 3,
+     "pagini": 2,
+     "rezumat": "Se propune modificarea H.C.L. nr. 211/2024 privind indicatorii tehnico-economici ai obiectivului de investiții de extindere a rețelelor de canalizare și apă potabilă din zona Tractorului. Proiectul stabilește valoarea totală a investiției de 13.520.355,97 lei fără TVA (16.329.804,60 lei cu TVA), valoarea C+M de 9.293.817,08 lei fără TVA (11.245.518,67 lei cu TVA), o durată de execuție de 12 luni și finanțare din bugetul local și alte surse legal constituite.",
+     "stare": "rezumat",
+     "sume": [
+      "13.520.355,97 lei",
+      "16.329.804,60 lei",
+      "9.293.817,08 lei",
+      "11.245.518,67 lei"
+     ]
+    },
+    {
+     "cine_e_afectat": "Școala Gimnazială nr. 1 Pantelimon și locuitorii orașului Pantelimon",
+     "data": "2026-12-09",
+     "fara_anexe": false,
+     "generat_la": "2026-12-15",
+     "model": "claude-haiku-5-5",
+     "nr": 267,
+     "obiect": "Proiect de hotărâre privind alocarea unei sume de bani din bugetul local către Școala Gimnazială nr. 1 Pantelimon",
+     "pagina": 5,
+     "pagini": 2,
+     "rezumat": "Se propune alocarea sumei de 260.300 lei din bugetul local pe anul 2026 către Școala Gimnazială nr. 1 Pantelimon, pentru achiziționarea monografiei orașului Pantelimon. Directorul școlii ar răspunde de utilizarea și justificarea sumei, iar Primăria ar duce la îndeplinire hotărârea.",
+     "stare": "rezumat",
+     "sume": [
+      "260.300 lei"
+     ]
+    },
+    {
+     "cine_e_afectat": "o persoană fizică din orașul Pantelimon",
+     "data": "2026-12-09",
+     "fara_anexe": false,
+     "generat_la": "2026-12-15",
+     "model": "claude-haiku-5-5",
+     "nr": 268,
+     "obiect": "Proiect de hotărâre privind acordarea unui ajutor de urgență unei persoane fizice din oraș",
+     "pagina": 7,
+     "pagini": 2,
+     "rezumat": "Se propune acordarea unui ajutor de urgență în sumă de 20.000 lei din bugetul local unui locuitor al orașului, din cauza unei situații deosebite datorate stării de sănătate. Proiectul nu a fost adoptat încă.",
+     "stare": "rezumat",
+     "sume": [
+      "20.000 lei"
+     ]
+    }
+   ],
+   "lungime": 5790941,
+   "pagini": 8,
+   "sha256": "928ce2595e4badd4c51e819c2e495444f6c0d2e79390051c192765feae8b40f2",
+   "tip": "proiecte",
+   "tip_sedinta": "extraordinară cu convocare de îndată",
+   "titlu": "Proiecte supuse aprobarii in sedinta extraordinara cu convocare de indata 10.12.2026",
+   "url": "https://www.primariapantelimon.ro/assets/media0405/Proiecte-supuse-aprobarii-in-sedinta-extraordinara-cu-convocare-de-indata-10.12.2026.pdf",
+   "vazut_la": "2026-12-15"
+  },
   {
    "data": "2026-11-27",
    "etag": "\"d1e66e-6613601e79d86\"",
@@ -55,7 +137,7 @@
    "tip_sedinta": "extraordinară cu convocare de îndată",
    "titlu": "Proiecte de hotarare supuse aprobarii sedintei extraordinara cu convocare de indata din 27.11.2026",
    "url": "https://www.primariapantelimon.ro/assets/media0405/Proiecte-de-hotarare-supuse-aprobarii-sedintei-extraordinara-cu-convocare-de-indata-din-27.11.2026.pdf",
-   "vazut_la": "2026-12-07"
+   "vazut_la": "2026-12-15"
   },
   {
    "data": "2026-11-25",
@@ -408,7 +490,7 @@
    "tip_sedinta": "",
    "titlu": "Proiecte de hotarare supuse aprobarii in sedinta din 25.11.2026",
    "url": "https://www.primariapantelimon.ro/assets/media0405/Proiecte-de-hotarare-supuse-aprobarii-in-sedinta-din-25.11.2026.pdf",
-   "vazut_la": "2026-12-07"
+   "vazut_la": "2026-12-15"
   },
   {
    "data": "2026-11-18",
@@ -499,7 +581,7 @@
    "tip_sedinta": "extraordinară cu convocare de îndată",
    "titlu": "Proiecte de hotarare supuse aprobarii in sedinta extraordinara cu convocare de indata din 18.11.2026",
    "url": "https://www.primariapantelimon.ro/assets/media0405/Proiecte-de-hotarare-supuse-aprobarii-in-sedinta-extraordinara-cu-convocare-de-indata-din-18.11.2026.pdf",
-   "vazut_la": "2026-12-07"
+   "vazut_la": "2026-12-15"
   },
   {
    "data": "2026-10-28",
@@ -947,7 +1029,7 @@
    "tip_sedinta": "ordinară",
    "titlu": "Proiecte de hotarare supuse aprobarii in sedinta ordinara din 28.10.2026",
    "url": "https://www.primariapantelimon.ro/assets/media0405/Proiecte-de-hotarare-supuse-aprobarii-in-sedinta-ordinara-din-28.10.2026.pdf",
-   "vazut_la": "2026-12-07"
+   "vazut_la": "2026-12-15"
   },
   {
    "data": "2026-10-19",
@@ -973,7 +1055,7 @@
    "tip_sedinta": "extraordinară cu convocare de îndată",
    "titlu": "Proiect de hotarare supus aprobării in sedinta extraordinara cu convocare de indata din 19.10.2026",
    "url": "https://www.primariapantelimon.ro/assets/media0405/Proiect-de-hotarare-supus-aprobării-in-sedinta-extraordinara-cu-convocare-de-indata-din-19.10.2026.pdf",
-   "vazut_la": "2026-12-07"
+   "vazut_la": "2026-12-15"
   },
   {
    "data": "2026-10-09",
@@ -1008,7 +1090,7 @@
    "tip_sedinta": "extraordinară cu convocare de îndată",
    "titlu": "Proiect hotarare supus aprobarii sedinta extraordinara cu convocare de indata din 09.10.2026",
    "url": "https://www.primariapantelimon.ro/assets/media0405/Proiect-hotarare-supus-aprobarii-sedinta-extraordinara-cu-convocare-de-indata-din-09.10.2026.pdf",
-   "vazut_la": "2026-12-07"
+   "vazut_la": "2026-12-15"
   },
   {
    "data": "2026-09-30",
@@ -1373,7 +1455,7 @@
    "tip_sedinta": "ordinară",
    "titlu": "Proiecte de hotarare supuse aprobarii in sedinta ordinara 30.09.2026",
    "url": "https://www.primariapantelimon.ro/assets/media0405/Proiecte-de-hotarare-supuse-aprobarii-in-sedinta-ordinara-30.09.2026.pdf",
-   "vazut_la": "2026-12-07"
+   "vazut_la": "2026-12-15"
   },
   {
    "data": "2026-08-12",
@@ -1623,7 +1705,7 @@
    "tip_sedinta": "ordinară",
    "titlu": "Proiecte de hotarare supuse dezbaterii in sedinta ordinara din 12.08.2026",
    "url": "https://www.primariapantelimon.ro/assets/media0405/Proiecte-de-hotarare-supuse-dezbaterii-in-sedinta-ordinara-din-12.08.2026.pdf",
-   "vazut_la": "2026-12-07"
+   "vazut_la": "2026-12-15"
   },
   {
    "data": "2026-07-08",
@@ -1669,7 +1751,7 @@
    "tip_sedinta": "extraordinară cu convocare de îndată",
    "titlu": "Proiecte supuse aprobarii in sedinta extraordinara cu convocare de indata din data de 08.07.2026",
    "url": "https://www.primariapantelimon.ro/assets/media0405/Proiecte-supuse-aprobarii-in-sedinta-extraordinara-cu-convocare-de-indata-din-data-de-08.07.2026.pdf",
-   "vazut_la": "2026-12-07"
+   "vazut_la": "2026-12-15"
   },
   {
    "data": "2026-06-30",
@@ -2036,7 +2118,7 @@
    "tip_sedinta": "ordinară",
    "titlu": "Proiecte hotarare supuse dezbaterii in sedinta ordina din 30.06.2026",
    "url": "https://www.primariapantelimon.ro/assets/media0405/Proiecte-hotarare-supuse-dezbaterii-in-sedinta-ordina-din-30.06.2026.pdf",
-   "vazut_la": "2026-12-07"
+   "vazut_la": "2026-12-15"
   },
   {
    "data": "2026-06-12",
@@ -2105,7 +2187,7 @@
    "tip_sedinta": "extraordinară cu convocare de îndată",
    "titlu": "Proiecte supuse aprobarii sedinta extraordinara cu convocare de indata din 12.06.2026",
    "url": "https://www.primariapantelimon.ro/assets/media0405/Proiecte-supuse-aprobarii-sedinta-extraordinara-cu-convocare-de-indata-din-12.06.2026.pdf",
-   "vazut_la": "2026-12-07"
+   "vazut_la": "2026-12-15"
   },
   {
    "data": "2026-05-26",
@@ -2180,7 +2262,7 @@
    "tip_sedinta": "extraordinară cu convocare de îndată",
    "titlu": "Proiecte de hotarare supuse aprobarii sedinta extraordinara cu convocare de indata in 26.05.2026",
    "url": "https://www.primariapantelimon.ro/assets/media0405/Proiecte-de-hotarare-supuse-aprobarii-sedinta-extraordinara-cu-convocare-de-indata-in-26.05.2026.pdf",
-   "vazut_la": "2026-12-07"
+   "vazut_la": "2026-12-15"
   },
   {
    "data": "2026-05-19",
@@ -2277,7 +2359,7 @@
    "tip_sedinta": "extraordinară cu convocare de îndată",
    "titlu": "Proiecte de hotarare supuse aprobarii sedinta extraordinara cu convocare de indata in 19.05.2026",
    "url": "https://www.primariapantelimon.ro/assets/media0405/Proiecte-de-hotarare-supuse-aprobarii-sedinta-extraordinara-cu-convocare-de-indata-in-19.05.2026.pdf",
-   "vazut_la": "2026-12-07"
+   "vazut_la": "2026-12-15"
   },
   {
    "data": "2026-05-13",
@@ -2397,7 +2479,7 @@
    "tip_sedinta": "ordinară",
    "titlu": "Proiecte de hotarare supuse aprobarii in sedinta ordinara din data de 13.05.2026 (2)",
    "url": "https://www.primariapantelimon.ro/assets/media0405/Proiecte-de-hotarare-supuse-aprobarii-in-sedinta-ordinara-din-data-de-13.05.2026-2.pdf",
-   "vazut_la": "2026-12-07"
+   "vazut_la": "2026-12-15"
   },
   {
    "data": "2026-05-13",
@@ -2872,7 +2954,7 @@
    "tip_sedinta": "ordinară",
    "titlu": "Proiecte de hotarare supuse aprobarii in sedinta ordinara din data de 13.05.2026",
    "url": "https://www.primariapantelimon.ro/assets/media0405/Proiecte-de-hotarare-supuse-aprobarii-in-sedinta-ordinara-din-data-de-13.05.2026.pdf",
-   "vazut_la": "2026-12-07"
+   "vazut_la": "2026-12-15"
   },
   {
    "data": "2026-04-15",
@@ -2934,7 +3016,7 @@
    "tip_sedinta": "extraordinară cu convocare de îndată",
    "titlu": "Proiecte supuse aprobãrii în ședința extraordinara cu convocare de îndata în 15.04.2026",
    "url": "https://www.primariapantelimon.ro/assets/media0405/Proiecte-supuse-aprobarii-in-sedinta-extraordinara-cu-convocare-de-indata-in-15.04.2026.pdf",
-   "vazut_la": "2026-12-07"
+   "vazut_la": "2026-12-15"
   },
   {
    "data": "2026-03-31",
@@ -3348,7 +3430,7 @@
    "tip_sedinta": "ordinară",
    "titlu": "H.C.L. sedinta ordinara din 31.03.2026",
    "url": "https://www.primariapantelimon.ro/assets/media0405/H.C.L.-sedinta-ordinara-din-31.03.2026.pdf",
-   "vazut_la": "2026-12-07"
+   "vazut_la": "2026-12-15"
   },
   {
    "data": "2026-03-31",
@@ -3775,7 +3857,7 @@
    "tip_sedinta": "ordinară",
    "titlu": "Proiecte supuse aprobării în sedința ordinară 31.03.2026",
    "url": "https://www.primariapantelimon.ro/assets/media0405/Proiecte-supuse-aprobării-sedința-ordinară-31.03.2026.pdf",
-   "vazut_la": "2026-12-07"
+   "vazut_la": "2026-12-15"
   },
   {
    "data": "2026-03-04",
@@ -3801,7 +3883,7 @@
    "tip_sedinta": "extraordinară cu convocare de îndată",
    "titlu": "H.C.L. sedinta exaordinara cu convocare de indata din 04.03.2026",
    "url": "https://www.primariapantelimon.ro/assets/media0405/HCL-sedinta-exaordinara-cu-convocare-de-indata-din-04.03.2026.pdf",
-   "vazut_la": "2026-12-07"
+   "vazut_la": "2026-12-15"
   },
   {
    "data": "2026-03-04",
@@ -3829,7 +3911,7 @@
    "tip_sedinta": "",
    "titlu": "Proiect de hotarare supus aprobarii in sedinta din data de 04.03.2026",
    "url": "https://www.primariapantelimon.ro/assets/media0405/Proiect-de-hotarare-supus-aprobarii-in-sedinta-din-data-de-04.03.2026.pdf",
-   "vazut_la": "2026-12-07"
+   "vazut_la": "2026-12-15"
   },
   {
    "data": "2026-02-25",
@@ -4013,7 +4095,7 @@
    "tip_sedinta": "ordinară",
    "titlu": "Proiecte de hotarare supuse aprobarii sedinta ordinara din 25.02.2026",
    "url": "https://www.primariapantelimon.ro/assets/media0405/Proiecte-de-hotarare-supuse-aprobarii-sedinta-ordinara-din-25.02.2026.pdf",
-   "vazut_la": "2026-12-07"
+   "vazut_la": "2026-12-15"
   },
   {
    "data": "2026-01-28",
@@ -4197,7 +4279,7 @@
    "tip_sedinta": "ordinară",
    "titlu": "Proiecte hotarare supuse aprobarii sedinta ordinara din 28.01.2026",
    "url": "https://www.primariapantelimon.ro/assets/media0405/Proiecte-hotarare-supuse-aprobarii-sedinta-ordinara-din-28.01.2026.pdf",
-   "vazut_la": "2026-12-07"
+   "vazut_la": "2026-12-15"
   },
   {
    "data": "2025-12-22",
@@ -4225,7 +4307,7 @@
    "tip_sedinta": "ordinară cu convocare de îndată",
    "titlu": "H.C.L. sedinta ordinara cu convocare de indata din 22.12.2025",
    "url": "https://www.primariapantelimon.ro/assets/media0405/H.C.L.-sedinta-ordinara-cu-convocare-de-indata-din-22.12.2025.pdf",
-   "vazut_la": "2026-12-07"
+   "vazut_la": "2026-12-15"
   },
   {
    "data": "2025-12-22",
@@ -4253,7 +4335,7 @@
    "tip_sedinta": "extraordinară cu convocare de îndată",
    "titlu": "Proiect de hotarare supus aprobarii in sedinta extraordinara cu convocare de indata din 22.12.2025",
    "url": "https://www.primariapantelimon.ro/assets/media0405/Proiect-de-hotarare-supus-aprobarii-in-sedinta-extraordinara-cu-convocare-de-indata-din-22.12.2025.pdf",
-   "vazut_la": "2026-12-07"
+   "vazut_la": "2026-12-15"
   },
   {
    "data": "2025-12-17",
@@ -4701,7 +4783,7 @@
    "tip_sedinta": "ordinară",
    "titlu": "H.C.L. sedinta ordinara din 17.12.2025",
    "url": "https://www.primariapantelimon.ro/assets/media0405/H.C.L.-sedinta-ordinara-din-17.12.2025.pdf",
-   "vazut_la": "2026-12-07"
+   "vazut_la": "2026-12-15"
   },
   {
    "data": "2025-11-26",
@@ -4751,7 +4833,7 @@
    "tip_sedinta": "extraordinară cu convocare de îndată",
    "titlu": "H.C.L.sedinta extraordinara cu convocare de indata din 26.11.2025",
    "url": "https://www.primariapantelimon.ro/assets/media0405/H.C.L.sedinta-extraordinara-cu-convocare-de-indata-din-26.11.2025.pdf",
-   "vazut_la": "2026-12-07"
+   "vazut_la": "2026-12-15"
   },
   {
    "data": "2025-11-26",
@@ -4801,7 +4883,7 @@
    "tip_sedinta": "extraordinară cu convocare de îndată",
    "titlu": "Proiecte supuse aprobarii in sedinta extraordinara cu convocare de indata din 26.11.2025",
    "url": "https://www.primariapantelimon.ro/assets/media0405/Proiecte-supuse-aprobarii-in-sedinta-extraordinara-cu-convocare-de-indata-din-26.11.2025.pdf",
-   "vazut_la": "2026-12-07"
+   "vazut_la": "2026-12-15"
   },
   {
    "data": "2025-11-26",
@@ -4829,7 +4911,7 @@
    "tip_sedinta": "extraordinară cu convocare de îndată",
    "titlu": "P.V. sedinta extraodinara cu convocare de indata din 26.11.2025",
    "url": "https://www.primariapantelimon.ro/assets/media0405/P.V.-sedinta-extraodinara-cu-convocare-de-indata-din-26.11.2025.pdf",
-   "vazut_la": "2026-12-07"
+   "vazut_la": "2026-12-15"
   },
   {
    "data": "2025-11-21",
@@ -4855,7 +4937,7 @@
    "tip_sedinta": "extraordinară cu convocare de îndată",
    "titlu": "H.C.L.sedinta extraordinara convocare de indata din 21.11.2025",
    "url": "https://www.primariapantelimon.ro/assets/media0405/H.C.L.sedinta-extraordinara-convocare-de-indata-din-21.11.2025.pdf",
-   "vazut_la": "2026-12-07"
+   "vazut_la": "2026-12-15"
   },
   {
    "data": "2025-11-21",
@@ -4881,7 +4963,7 @@
    "tip_sedinta": "extraordinară cu convocare de îndată",
    "titlu": "Proiect hotarare supus aprobarii in sedinta extraordinara cu convocare de indata din 21.11.2025",
    "url": "https://www.primariapantelimon.ro/assets/media0405/Proiect-hotarare-supus-aprobarii-in-sedinta-extraordinara-cu-convocare-de-indata-din-21.11.2025.pdf",
-   "vazut_la": "2026-12-07"
+   "vazut_la": "2026-12-15"
   },
   {
    "data": "2025-11-21",
@@ -4909,7 +4991,7 @@
    "tip_sedinta": "extraordinară cu convocare de îndată",
    "titlu": "P.V. sedinta extraodinara cu convocare de indata din 21.11.2025",
    "url": "https://www.primariapantelimon.ro/assets/media0405/P.V.-sedinta-extraodinara-cu-convocare-de-indata-din-21.11.2025.pdf",
-   "vazut_la": "2026-12-07"
+   "vazut_la": "2026-12-15"
   },
   {
    "data": "2025-11-19",
@@ -5036,7 +5118,7 @@
    "tip_sedinta": "ordinară",
    "titlu": "H.C.L.sedinta ordinara din data de 19.11.2025",
    "url": "https://www.primariapantelimon.ro/assets/media0405/H.C.L.sedinta-ordinara-din-data-de-19.11.2025.pdf",
-   "vazut_la": "2026-12-07"
+   "vazut_la": "2026-12-15"
   },
   {
    "data": "2025-11-19",
@@ -5165,7 +5247,7 @@
    "tip_sedinta": "ordinară",
    "titlu": "Proiecte supuse aprobarii in sedinta ordinara 19.11.2025",
    "url": "https://www.primariapantelimon.ro/assets/media0405/Proiecte-supuse-aprobarii-in-sedinta-ordinara-19.11.2025.pdf",
-   "vazut_la": "2026-12-07"
+   "vazut_la": "2026-12-15"
   },
   {
    "data": "2025-11-19",
@@ -5193,7 +5275,7 @@
    "tip_sedinta": "ordinară",
    "titlu": "P.V. sedinta ordinara din data de 19.11.2025",
    "url": "https://www.primariapantelimon.ro/assets/media0405/P.V.-sedinta-ordinara-din-data-de-19.11.2025.pdf",
-   "vazut_la": "2026-12-07"
+   "vazut_la": "2026-12-15"
   },
   {
    "data": "2025-10-30",
@@ -5536,7 +5618,7 @@
    "tip_sedinta": "ordinară",
    "titlu": "H.C.L. sedinta ordinara din 30.10.2025 (II)",
    "url": "https://www.primariapantelimon.ro/assets/media0405/H.C.L.-sedinta-ordinara-din-30.10.2025-1.pdf",
-   "vazut_la": "2026-12-07"
+   "vazut_la": "2026-12-15"
   },
   {
    "data": "2025-10-30",
@@ -5710,7 +5792,7 @@
    "tip_sedinta": "ordinară",
    "titlu": "H.C.L. sedinta ordinara din 30.10.2025 (I)",
    "url": "https://www.primariapantelimon.ro/assets/media0405/H.C.L.-sedinta-ordinara-din-30.10.2025.pdf",
-   "vazut_la": "2026-12-07"
+   "vazut_la": "2026-12-15"
   },
   {
    "data": "2025-10-30",
@@ -6067,7 +6149,7 @@
    "tip_sedinta": "ordinară",
    "titlu": "Proiecte de hotarare supuse aprobarii in sedinta ordinara din 30.10.2025",
    "url": "https://www.primariapantelimon.ro/assets/media0405/Proiecte-de-hotarare-supuse-aprobarii-in-sedinta-ordinara-din-30.10.2025.pdf",
-   "vazut_la": "2026-12-07"
+   "vazut_la": "2026-12-15"
   },
   {
    "data": "2025-10-30",
@@ -6094,7 +6176,7 @@
    "tip_sedinta": "ordinară",
    "titlu": "P.V. sedinta ordinara din 30.10.2025",
    "url": "https://www.primariapantelimon.ro/assets/media0405/P.V.-sedinta-ordinara-din-30.10.2025.pdf",
-   "vazut_la": "2026-12-07"
+   "vazut_la": "2026-12-15"
   },
   {
    "data": "2025-09-30",
@@ -6419,7 +6501,7 @@
    "tip_sedinta": "ordinară",
    "titlu": "H.C.L. sedinta ordinara din 30.09.2025",
    "url": "https://www.primariapantelimon.ro/assets/media0405/H.C.L.-sedinta-ordinara-din-30.09.2025.pdf",
-   "vazut_la": "2026-12-07"
+   "vazut_la": "2026-12-15"
   },
   {
    "data": "2025-09-24",
@@ -6452,7 +6534,7 @@
    "tip_sedinta": "",
    "titlu": "H.C.L. nr.126 din 24.09.2025",
    "url": "https://www.primariapantelimon.ro/assets/media0405/H.C.L.-nr.126-din-24.09.2025.pdf",
-   "vazut_la": "2026-12-07"
+   "vazut_la": "2026-12-15"
   },
   {
    "data": "2025-09-24",
@@ -6478,7 +6560,7 @@
    "tip_sedinta": "extraordinară cu convocare de îndată",
    "titlu": "Proiect hotarare supus aprobarii in sedinta extraordinara cu convocare de indata in 24.09.2025",
    "url": "https://www.primariapantelimon.ro/assets/media0405/Proiect-hotarare-supus-aprobarii-in-sedinta-extraordinara-cu-convocare-de-indata-in-24.09.2025.pdf",
-   "vazut_la": "2026-12-07"
+   "vazut_la": "2026-12-15"
   },
   {
    "data": "2025-09-24",
@@ -6506,7 +6588,7 @@
    "tip_sedinta": "extraordinară cu convocare de îndată",
    "titlu": "P.V. sedinta extraordinara cu convocare de indata din data de 24.09.2025",
    "url": "https://www.primariapantelimon.ro/assets/media0405/P.V.-sedinta-extraordinara-cu-convocare-de-indata-din-data-de-24.09.2025.pdf",
-   "vazut_la": "2026-12-07"
+   "vazut_la": "2026-12-15"
   },
   {
    "data": "2025-09-12",
@@ -6563,7 +6645,7 @@
    "tip_sedinta": "extraordinară cu convocare de îndată",
    "titlu": "H.C.L.sedinta extraordinara cu convocare de indata din 12.09.2025",
    "url": "https://www.primariapantelimon.ro/assets/media0405/H.C.L.sedinta-extraordinara-cu-convocare-de-indata-din-12.09.2025.pdf",
-   "vazut_la": "2026-12-07"
+   "vazut_la": "2026-12-15"
   },
   {
    "data": "2025-09-12",
@@ -6626,7 +6708,7 @@
    "tip_sedinta": "extraordinară cu convocare de îndată",
    "titlu": "Proiecte de hotarare supuse aprobarii in sedinta extraordinara cu convocare de indata din 12.09.2025",
    "url": "https://www.primariapantelimon.ro/assets/media0405/Proiecte-de-hotarare-supuse-aprobarii-in-sedinta-extraordinara-cu-convocare-de-indata-din-12.09.2025.pdf",
-   "vazut_la": "2026-12-07"
+   "vazut_la": "2026-12-15"
   },
   {
    "data": "2025-09-12",
@@ -6652,7 +6734,7 @@
    "tip_sedinta": "extraordinară",
    "titlu": "P.V. sedinta extraordinara din 12.09.2025",
    "url": "https://www.primariapantelimon.ro/assets/media0405/P.V.-sedinta-extraordinara-din-12.09.2025.pdf",
-   "vazut_la": "2026-12-07"
+   "vazut_la": "2026-12-15"
   },
   {
    "data": "2025-08-27",
@@ -6819,7 +6901,7 @@
    "tip_sedinta": "ordinară",
    "titlu": "H.C.L. sedinta ordinara 27.08.2025",
    "url": "https://www.primariapantelimon.ro/assets/media0405/H.C.L.-sedinta-ordinara-27.08.2025.pdf",
-   "vazut_la": "2026-12-07"
+   "vazut_la": "2026-12-15"
   },
   {
    "data": "2025-08-27",
@@ -7011,7 +7093,7 @@
    "tip_sedinta": "",
    "titlu": "Proiecte de hotarare supuse aprobarii in sedinta din 27.08.2025",
    "url": "https://www.primariapantelimon.ro/assets/media0405/Proiecte-de-hotarare-supuse-aprobarii-in-sedinta-din-27.08.2025.pdf",
-   "vazut_la": "2026-12-07"
+   "vazut_la": "2026-12-15"
   },
   {
    "data": "2025-08-27",
@@ -7037,7 +7119,7 @@
    "tip_sedinta": "ordinară",
    "titlu": "P.V. sedinta ordinara din 27.08.2025",
    "url": "https://www.primariapantelimon.ro/assets/media0405/P.V.-sedinta-ordinara-din-27.08.2025.pdf",
-   "vazut_la": "2026-12-07"
+   "vazut_la": "2026-12-15"
   },
   {
    "data": "2025-08-18",
@@ -7084,7 +7166,7 @@
    "tip_sedinta": "extraordinară cu convocare de îndată",
    "titlu": "H.C.L. sedinta extraordinara cu convocare de indata 18.08.2025",
    "url": "https://www.primariapantelimon.ro/assets/media0405/H.C.L.-sedinta-extraordinara-cu-convocare-de-indata-18.08.2025.pdf",
-   "vazut_la": "2026-12-07"
+   "vazut_la": "2026-12-15"
   },
   {
    "data": "2025-08-18",
@@ -7110,7 +7192,7 @@
    "tip_sedinta": "extraordinară cu convocare de îndată",
    "titlu": "Proiect supus dezbaterii in sedinta extraordinara cu convocare de indata 18.08.2025",
    "url": "https://www.primariapantelimon.ro/assets/media0405/Proiect-supus-dezbaterii-in-sedinta-extraordinara-cu-convocare-de-indata-18.08.2025.pdf",
-   "vazut_la": "2026-12-07"
+   "vazut_la": "2026-12-15"
   },
   {
    "data": "2025-08-18",
@@ -7133,7 +7215,7 @@
    "tip_sedinta": "extraordinară cu convocare de îndată",
    "titlu": "P.V. sedinta extraordinara cu convocare de indata 18.08.2025",
    "url": "https://www.primariapantelimon.ro/assets/media0405/P.V.-sedinta-extraordinara-cu-convocare-de-indata-18.08.2025-1.pdf",
-   "vazut_la": "2026-12-07"
+   "vazut_la": "2026-12-15"
   },
   {
    "data": "2025-08-18",
@@ -7147,7 +7229,7 @@
    "tip_sedinta": "extraordinară cu convocare de îndată",
    "titlu": "P.V. sedinta extraordinara cu convocare de indata 18.08.2025",
    "url": "https://www.primariapantelimon.ro/assets/media0405/P.V.-sedinta-extraordinara-cu-convocare-de-indata-18.08.2025.pdf",
-   "vazut_la": "2026-12-07"
+   "vazut_la": "2026-12-15"
   },
   {
    "data": "2025-07-30",
@@ -7459,7 +7541,7 @@
    "tip_sedinta": "ordinară",
    "titlu": "H.C.L.Pantelimon sedinta ordinara 30.07.2025",
    "url": "https://www.primariapantelimon.ro/assets/media0405/H.C.L.Pantelimon-sedinta-ordinara-30.07.2025.pdf",
-   "vazut_la": "2026-12-07"
+   "vazut_la": "2026-12-15"
   },
   {
    "data": "2025-07-30",
@@ -7755,7 +7837,7 @@
    "tip_sedinta": "ordinară",
    "titlu": "Proiecte hotarare supuse aprobarii sedinta ordinara 30.07.2025",
    "url": "https://www.primariapantelimon.ro/assets/media0405/Proiecte-hotarare-supuse-aprobarii-sedinta-ordinara-30.07.2025.pdf",
-   "vazut_la": "2026-12-07"
+   "vazut_la": "2026-12-15"
   },
   {
    "data": "2025-07-30",
@@ -7785,7 +7867,7 @@
    "tip_sedinta": "ordinară",
    "titlu": "P.V. sedinta ordinara din 30.07.2025",
    "url": "https://www.primariapantelimon.ro/assets/media0405/P.V.-sedinta-ordinara-din-30.07.2025.pdf",
-   "vazut_la": "2026-12-07"
+   "vazut_la": "2026-12-15"
   },
   {
    "data": "2025-06-25",
@@ -7839,7 +7921,7 @@
    "tip_sedinta": "ordinară",
    "titlu": "HCL sedinta ordinara 25.06.2025",
    "url": "https://www.primariapantelimon.ro/assets/media0405/HCL-sedinta-ordinara-25.06.2025.pdf",
-   "vazut_la": "2026-12-07"
+   "vazut_la": "2026-12-15"
   },
   {
    "data": "2025-06-25",
@@ -7881,7 +7963,7 @@
    "tip_sedinta": "ordinară",
    "titlu": "Proiecte hotarare supuse aprobarii in sedinta ordinara 25.06.2025",
    "url": "https://www.primariapantelimon.ro/assets/media0405/Proiecte-hotarare-supuse-aprobarii-in-sedinta-ordinara-25.06.2025-1.pdf",
-   "vazut_la": "2026-12-07"
+   "vazut_la": "2026-12-15"
   },
   {
    "data": "2025-06-25",
@@ -7909,7 +7991,7 @@
    "tip_sedinta": "ordinară",
    "titlu": "P.V. sedinta ordinara 25.06.2025",
    "url": "https://www.primariapantelimon.ro/assets/media0405/P.V.-sedinta-ordinara-25.06.2025.pdf",
-   "vazut_la": "2026-12-07"
+   "vazut_la": "2026-12-15"
   },
   {
    "data": "2025-05-29",
@@ -8180,7 +8262,7 @@
    "tip_sedinta": "ordinară",
    "titlu": "H.C.L. sedinta ordinara din 29.05.2025",
    "url": "https://www.primariapantelimon.ro/assets/media0405/H.C.L.-sedinta-ordinara-din-29.05.2025.pdf",
-   "vazut_la": "2026-12-07"
+   "vazut_la": "2026-12-15"
   },
   {
    "data": "2025-05-29",
@@ -8406,7 +8488,7 @@
    "tip_sedinta": "ordinară",
    "titlu": "Proiecte de hotarare supuse dezbaterii in sedinta ordinara din 29.05.2025",
    "url": "https://www.primariapantelimon.ro/assets/media0405/Proiecte-de-hotarare-supuse-dezbaterii-in-sedinta-ordinara-din-29.05.2025.pdf",
-   "vazut_la": "2026-12-07"
+   "vazut_la": "2026-12-15"
   },
   {
    "data": "2025-05-29",
@@ -8432,7 +8514,7 @@
    "tip_sedinta": "ordinară",
    "titlu": "P.V. sedinta ordinara din 29.05.2025",
    "url": "https://www.primariapantelimon.ro/assets/media0405/P.V.-sedinta-ordinara-din-29.05.2025.pdf",
-   "vazut_la": "2026-12-07"
+   "vazut_la": "2026-12-15"
   },
   {
    "data": "2025-05-08",
@@ -8524,7 +8606,7 @@
    "tip_sedinta": "extraordinară cu convocare de îndată",
    "titlu": "H.C.L. sedinta cu convocare sedinta extraordinara cu convocare de indata di",
    "url": "https://www.primariapantelimon.ro/assets/media0405/H.C.L.-sedinta-cu-convocare-sedinta-extraordinara-cu-convocare-de-indata-din-08.05.2025.pdf",
-   "vazut_la": "2026-12-07"
+   "vazut_la": "2026-12-15"
   },
   {
    "data": "2025-05-08",
@@ -8609,7 +8691,7 @@
    "tip_sedinta": "extraordinară cu convocare de îndată",
    "titlu": "Proiecte supuse dezbaterii in sedinta cu convocare sedinta extraordinara cu convocare de indata din 08.05.2025",
    "url": "https://www.primariapantelimon.ro/assets/media0405/Proiecte-supuse-dezbaterii-in-sedinta-cu-convocare-sedinta-extraordinara-cu-convocare-de-indata-din-08.05.2025.pdf",
-   "vazut_la": "2026-12-07"
+   "vazut_la": "2026-12-15"
   },
   {
    "data": "2025-05-08",
@@ -8639,7 +8721,7 @@
    "tip_sedinta": "extraordinară cu convocare de îndată",
    "titlu": "P.V. sedinta cu convocare sedinta extraordinara cu convocare de indata din 08.05.2025",
    "url": "https://www.primariapantelimon.ro/assets/media0405/P.V.-sedinta-cu-convocare-sedinta-extraordinara-cu-convocare-de-indata-din-08.05.2025.pdf",
-   "vazut_la": "2026-12-07"
+   "vazut_la": "2026-12-15"
   },
   {
    "data": "2025-04-15",
@@ -8803,7 +8885,7 @@
    "tip_sedinta": "extraordinară cu convocare de îndată",
    "titlu": "H.C.L. sedinta extraordinara cu convocare de indata din 15.04.2025",
    "url": "https://www.primariapantelimon.ro/assets/media0405/H.C.L.-sedinta-extraordinara-cu-convocare-de-indata-din-15.04.2025-1.pdf",
-   "vazut_la": "2026-12-07"
+   "vazut_la": "2026-12-15"
   },
   {
    "data": "2025-04-15",
@@ -8985,7 +9067,7 @@
    "tip_sedinta": "extraordinară cu convocare de îndată",
    "titlu": "Proiecte supuse aprobarii sedinta extraordinara convocare de indata 15.04.2025",
    "url": "https://www.primariapantelimon.ro/assets/media0405/Proiecte-supuse-aprobarii-sedinta-extraordinara-convocare-de-indata-15.04.2025.pdf",
-   "vazut_la": "2026-12-07"
+   "vazut_la": "2026-12-15"
   },
   {
    "data": "2025-04-15",
@@ -9013,7 +9095,7 @@
    "tip_sedinta": "extraordinară cu convocare de îndată",
    "titlu": "P.V. sedinta extraordinara convocare de indata 15.04.2025",
    "url": "https://www.primariapantelimon.ro/assets/media0405/P.V.-sedinta-extraordinara-convocare-de-indata-15.04.2025.pdf",
-   "vazut_la": "2026-12-07"
+   "vazut_la": "2026-12-15"
   },
   {
    "data": "2025-03-26",
@@ -9167,7 +9249,7 @@
    "tip_sedinta": "ordinară",
    "titlu": "H.C.L.Pantelimon sedinta ordinara din data de 26.03.2025",
    "url": "https://www.primariapantelimon.ro/assets/media0405/H.C.L.Pantelimon-sedinta-ordinara-din-data-de-26.03.2025.pdf",
-   "vazut_la": "2026-12-07"
+   "vazut_la": "2026-12-15"
   },
   {
    "data": "2025-03-26",
@@ -9350,7 +9432,7 @@
    "tip_sedinta": "ordinară",
    "titlu": "Proiecte supuse aprobarii in sedinta ordinara in data de 26.03.2025",
    "url": "https://www.primariapantelimon.ro/assets/media0405/Proiecte-supuse-aprobarii-in-sedinta-ordinara-in-data-de-26.03.2025.pdf",
-   "vazut_la": "2026-12-07"
+   "vazut_la": "2026-12-15"
   },
   {
    "data": "2025-03-26",
@@ -9378,7 +9460,7 @@
    "tip_sedinta": "ordinară",
    "titlu": "P.V. sedinta ordinara din data de 26.03.2025",
    "url": "https://www.primariapantelimon.ro/assets/media0405/P.V.-sedinta-ordinara-din-data-de-26.03.2025-1.pdf",
-   "vazut_la": "2026-12-07"
+   "vazut_la": "2026-12-15"
   },
   {
    "data": "2025-02-26",
@@ -9660,7 +9742,7 @@
    "tip_sedinta": "ordinară",
    "titlu": "H.C.L. sedinta ordinara din 26.02.2025",
    "url": "https://www.primariapantelimon.ro/assets/media0405/H.C.L.-sedinta-ordinara-din-26.02.2025.pdf",
-   "vazut_la": "2026-12-07"
+   "vazut_la": "2026-12-15"
   },
   {
    "data": "2025-02-26",
@@ -9953,7 +10035,7 @@
    "tip_sedinta": "ordinară",
    "titlu": "Proiecte de hotarare supuse aprobarii in sedinta ordinara din 26.02.2025",
    "url": "https://www.primariapantelimon.ro/assets/media0405/Proiecte-de-hotarare-supuse-aprobarii-in-sedinta-ordinara-din-26.02.2025.pdf",
-   "vazut_la": "2026-12-07"
+   "vazut_la": "2026-12-15"
   },
   {
    "data": "2025-02-26",
@@ -9984,7 +10066,7 @@
    "tip_sedinta": "ordinară",
    "titlu": "P.V. sedinta ordinara 26.02.2025",
    "url": "https://www.primariapantelimon.ro/assets/media0405/P.V.-sedinta-ordinara-26.02.2025.pdf",
-   "vazut_la": "2026-12-07"
+   "vazut_la": "2026-12-15"
   },
   {
    "data": "2025-01-29",
@@ -10210,7 +10292,7 @@
    "tip_sedinta": "ordinară",
    "titlu": "H.C.L. sedinta ordinara din 29.01.2025",
    "url": "https://www.primariapantelimon.ro/assets/media0405/H.C.L.-sedinta-ordinara-din-29.01.2025.pdf",
-   "vazut_la": "2026-12-07"
+   "vazut_la": "2026-12-15"
   },
   {
    "data": "2025-01-29",
@@ -10396,7 +10478,7 @@
    "tip_sedinta": "ordinară",
    "titlu": "Proiecte supuse aprobarii in sedinta ordinara din 29.01.2025",
    "url": "https://www.primariapantelimon.ro/assets/media0405/Proiecte-supuse-aprobarii-in-sedinta-ordinara-din-29.01.2025.pdf",
-   "vazut_la": "2026-12-07"
+   "vazut_la": "2026-12-15"
   },
   {
    "data": "2025-01-29",
@@ -10422,16 +10504,16 @@
    "tip_sedinta": "ordinară",
    "titlu": "P.V. sedinta ordinara din 29.01.2025",
    "url": "https://www.primariapantelimon.ro/assets/media0405/P.V.-sedinta-ordinara-din-29.01.2025.pdf",
-   "vazut_la": "2026-12-07"
+   "vazut_la": "2026-12-15"
   }
  ],
  "ultima_rulare": {
-  "documente_pe_site": 76,
+  "documente_pe_site": 77,
   "furnizor": "anthropic",
   "ocr": true,
   "surse_fara_raspuns": 0,
-  "tokeni_iesire": 0,
-  "tokeni_intrare": 0
+  "tokeni_iesire": 1247,
+  "tokeni_intrare": 12377
  },
  "versiune": 1
 }
