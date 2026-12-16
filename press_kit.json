@@ -1,21 +1,21 @@
 {
   "schema_version": "1.1",
-  "generated_at": "2026-12-02",
+  "generated_at": "2026-12-16",
   "uat": {
     "name": "Orașul Pantelimon",
     "cif": "4420759",
     "judet": "Ilfov"
   },
   "statistici": {
-    "total_nereguli": 370,
-    "total_semnale": 370,
-    "contracte_cu_semnale": 263,
+    "total_nereguli": 382,
+    "total_semnale": 382,
+    "contracte_cu_semnale": 273,
     "critice": 31,
-    "majore": 102,
-    "medii": 237,
-    "total_contracte": 782,
-    "valoare_totala_ron": 173692510.67000005,
-    "valoare_totala_mil": 173.69,
+    "majore": 107,
+    "medii": 244,
+    "total_contracte": 803,
+    "valoare_totala_ron": 199066525.65000004,
+    "valoare_totala_mil": 199.07,
     "scor_transparenta": 19
   },
   "top_nereguli": [
@@ -25,7 +25,7 @@
       "descriere": "<strong>BETIRA CONSTRUCT</strong> (CUI 30520358) apare în <strong>4 categorii de indicatori</strong>: APROAPE_DE_PRAG, CRESTERE_BRUSCA_VALOARE, OFERTANT_UNIC, VALOARE_ROTUNDA_SUSPECTA. Contractele distincte cu semnale: <strong>7</strong>, în valoare de <strong>9.98 mil. RON</strong> (fiecare contrac",
       "furnizor": "BETIRA CONSTRUCT",
       "valoare_ron": 9982300.58,
-      "data": "2026-12-02",
+      "data": "2026-12-16",
       "contract_id": "global",
       "tip": "RISC_SISTEMIC_FIRMA",
       "anchor": "#nereguli-16"
@@ -36,7 +36,7 @@
       "descriere": "<strong>Constopograf Expert</strong> (CUI 25145252) apare în <strong>5 categorii de indicatori</strong>: APROAPE_DE_PRAG, CONTRACTE_CONSECUTIVE, FRAGMENTARE, OFERTANT_UNIC, VALOARE_ROTUNDA_SUSPECTA. Contractele distincte cu semnale: <strong>8</strong>, în valoare de <strong>2.16 mil. RON</strong> (f",
       "furnizor": "Constopograf Expert",
       "valoare_ron": 2160000.0,
-      "data": "2026-12-02",
+      "data": "2026-12-16",
       "contract_id": "global",
       "tip": "RISC_SISTEMIC_FIRMA",
       "anchor": "#nereguli-17"
@@ -47,7 +47,7 @@
       "descriere": "<strong>GEMCO TRADE</strong> (CUI 31335227) apare în <strong>3 categorii de indicatori</strong>: APROAPE_DE_PRAG, OFERTANT_UNIC, VALOARE_ROTUNDA_SUSPECTA. Contractele distincte cu semnale: <strong>6</strong>, în valoare de <strong>1.49 mil. RON</strong> (fiecare contract numărat o singură dată). Cum",
       "furnizor": "GEMCO TRADE",
       "valoare_ron": 1486280.0,
-      "data": "2026-12-02",
+      "data": "2026-12-16",
       "contract_id": "global",
       "tip": "RISC_SISTEMIC_FIRMA",
       "anchor": "#nereguli-18"
@@ -58,7 +58,7 @@
       "descriere": "<strong>RALEX PROIECT CONSTRUCT</strong> (CUI 29101593) apare în <strong>4 categorii de indicatori</strong>: APROAPE_DE_PRAG, FRAGMENTARE, OFERTANT_UNIC, VALOARE_ROTUNDA_SUSPECTA. Contractele distincte cu semnale: <strong>6</strong>, în valoare de <strong>1.20 mil. RON</strong> (fiecare contract num",
       "furnizor": "RALEX PROIECT CONSTRUCT",
       "valoare_ron": 1196850.0,
-      "data": "2026-12-02",
+      "data": "2026-12-16",
       "contract_id": "global",
       "tip": "RISC_SISTEMIC_FIRMA",
       "anchor": "#nereguli-20"
@@ -69,29 +69,18 @@
       "descriere": "<strong>FINANCE PUBLIC CONSULTING</strong> (CUI 47236831) apare în <strong>4 categorii de indicatori</strong>: APROAPE_DE_PRAG, FRAGMENTARE, OFERTANT_UNIC, VALOARE_ROTUNDA_SUSPECTA. Contractele distincte cu semnale: <strong>7</strong>, în valoare de <strong>1.04 mil. RON</strong> (fiecare contract n",
       "furnizor": "FINANCE PUBLIC CONSULTING",
       "valoare_ron": 1045000.0,
-      "data": "2026-12-02",
+      "data": "2026-12-16",
       "contract_id": "global",
       "tip": "RISC_SISTEMIC_FIRMA",
       "anchor": "#nereguli-21"
     },
     {
-      "titlu": "Furnizor cu indicatori cumulați — 3 categorii",
+      "titlu": "Furnizor cu indicatori cumulați — 5 categorii",
       "severitate": "CRITIC",
-      "descriere": "<strong>PERCONS EU</strong> (CUI 25535239) apare în <strong>3 categorii de indicatori</strong>: APROAPE_DE_PRAG, OFERTANT_UNIC, VALOARE_ROTUNDA_SUSPECTA. Contractele distincte cu semnale: <strong>7</strong>, în valoare de <strong>891K RON</strong> (fiecare contract numărat o singură dată). Cumulul p",
-      "furnizor": "PERCONS EU",
-      "valoare_ron": 891000.0,
-      "data": "2026-12-02",
-      "contract_id": "global",
-      "tip": "RISC_SISTEMIC_FIRMA",
-      "anchor": "#nereguli-19"
-    },
-    {
-      "titlu": "Furnizor cu indicatori cumulați — 4 categorii",
-      "severitate": "CRITIC",
-      "descriere": "<strong>UNITH2B</strong> (CUI 31279763) apare în <strong>4 categorii de indicatori</strong>: APROAPE_DE_PRAG, FRAGMENTARE, OFERTANT_UNIC, VALOARE_ROTUNDA_SUSPECTA. Contractele distincte cu semnale: <strong>5</strong>, în valoare de <strong>755K RON</strong> (fiecare contract numărat o singură dată).",
+      "descriere": "<strong>UNITH2B</strong> (CUI 31279763) apare în <strong>5 categorii de indicatori</strong>: APROAPE_DE_PRAG, CONTRACTE_CONSECUTIVE, FRAGMENTARE, OFERTANT_UNIC, VALOARE_ROTUNDA_SUSPECTA. Contractele distincte cu semnale: <strong>6</strong>, în valoare de <strong>1.02 mil. RON</strong> (fiecare contr",
       "furnizor": "UNITH2B",
-      "valoare_ron": 755000.0,
-      "data": "2026-12-02",
+      "valoare_ron": 1025000.0,
+      "data": "2026-12-16",
       "contract_id": "global",
       "tip": "RISC_SISTEMIC_FIRMA",
       "anchor": "#nereguli-24"
@@ -99,10 +88,21 @@
     {
       "titlu": "Furnizor cu indicatori cumulați — 3 categorii",
       "severitate": "CRITIC",
+      "descriere": "<strong>PERCONS EU</strong> (CUI 25535239) apare în <strong>3 categorii de indicatori</strong>: APROAPE_DE_PRAG, OFERTANT_UNIC, VALOARE_ROTUNDA_SUSPECTA. Contractele distincte cu semnale: <strong>7</strong>, în valoare de <strong>891K RON</strong> (fiecare contract numărat o singură dată). Cumulul p",
+      "furnizor": "PERCONS EU",
+      "valoare_ron": 891000.0,
+      "data": "2026-12-16",
+      "contract_id": "global",
+      "tip": "RISC_SISTEMIC_FIRMA",
+      "anchor": "#nereguli-19"
+    },
+    {
+      "titlu": "Furnizor cu indicatori cumulați — 3 categorii",
+      "severitate": "CRITIC",
       "descriere": "<strong>PANORAMIC CONCEPT CONS</strong> (CUI 37655409) apare în <strong>3 categorii de indicatori</strong>: APROAPE_DE_PRAG, OFERTANT_UNIC, VALOARE_ROTUNDA_SUSPECTA. Contractele distincte cu semnale: <strong>3</strong>, în valoare de <strong>735K RON</strong> (fiecare contract numărat o singură dată",
       "furnizor": "PANORAMIC CONCEPT CONS",
       "valoare_ron": 735000.0,
-      "data": "2026-12-02",
+      "data": "2026-12-16",
       "contract_id": "global",
       "tip": "RISC_SISTEMIC_FIRMA",
       "anchor": "#nereguli-23"
@@ -137,7 +137,7 @@
       "descriere": "<strong>BETIRA CONSTRUCT</strong> (CUI 30520358) apare în <strong>4 categorii de indicatori</strong>: APROAPE_DE_PRAG, CRESTERE_BRUSCA_VALOARE, OFERTANT_UNIC, VALOARE_ROTUNDA_SUSPECTA. Contractele distincte cu semnale: <strong>7</strong>, în valoare de <strong>9.98 mil. RON</strong> (fiecare contrac",
       "furnizor": "BETIRA CONSTRUCT",
       "valoare_ron": 9982300.58,
-      "data": "2026-12-02",
+      "data": "2026-12-16",
       "contract_id": "global",
       "tip": "RISC_SISTEMIC_FIRMA",
       "anchor": "#nereguli-16"
@@ -148,7 +148,7 @@
       "descriere": "<strong>Constopograf Expert</strong> (CUI 25145252) apare în <strong>5 categorii de indicatori</strong>: APROAPE_DE_PRAG, CONTRACTE_CONSECUTIVE, FRAGMENTARE, OFERTANT_UNIC, VALOARE_ROTUNDA_SUSPECTA. Contractele distincte cu semnale: <strong>8</strong>, în valoare de <strong>2.16 mil. RON</strong> (f",
       "furnizor": "Constopograf Expert",
       "valoare_ron": 2160000.0,
-      "data": "2026-12-02",
+      "data": "2026-12-16",
       "contract_id": "global",
       "tip": "RISC_SISTEMIC_FIRMA",
       "anchor": "#nereguli-17"
@@ -159,7 +159,7 @@
       "descriere": "<strong>GEMCO TRADE</strong> (CUI 31335227) apare în <strong>3 categorii de indicatori</strong>: APROAPE_DE_PRAG, OFERTANT_UNIC, VALOARE_ROTUNDA_SUSPECTA. Contractele distincte cu semnale: <strong>6</strong>, în valoare de <strong>1.49 mil. RON</strong> (fiecare contract numărat o singură dată). Cum",
       "furnizor": "GEMCO TRADE",
       "valoare_ron": 1486280.0,
-      "data": "2026-12-02",
+      "data": "2026-12-16",
       "contract_id": "global",
       "tip": "RISC_SISTEMIC_FIRMA",
       "anchor": "#nereguli-18"
@@ -170,7 +170,7 @@
       "descriere": "<strong>RALEX PROIECT CONSTRUCT</strong> (CUI 29101593) apare în <strong>4 categorii de indicatori</strong>: APROAPE_DE_PRAG, FRAGMENTARE, OFERTANT_UNIC, VALOARE_ROTUNDA_SUSPECTA. Contractele distincte cu semnale: <strong>6</strong>, în valoare de <strong>1.20 mil. RON</strong> (fiecare contract num",
       "furnizor": "RALEX PROIECT CONSTRUCT",
       "valoare_ron": 1196850.0,
-      "data": "2026-12-02",
+      "data": "2026-12-16",
       "contract_id": "global",
       "tip": "RISC_SISTEMIC_FIRMA",
       "anchor": "#nereguli-20"
@@ -181,29 +181,18 @@
       "descriere": "<strong>FINANCE PUBLIC CONSULTING</strong> (CUI 47236831) apare în <strong>4 categorii de indicatori</strong>: APROAPE_DE_PRAG, FRAGMENTARE, OFERTANT_UNIC, VALOARE_ROTUNDA_SUSPECTA. Contractele distincte cu semnale: <strong>7</strong>, în valoare de <strong>1.04 mil. RON</strong> (fiecare contract n",
       "furnizor": "FINANCE PUBLIC CONSULTING",
       "valoare_ron": 1045000.0,
-      "data": "2026-12-02",
+      "data": "2026-12-16",
       "contract_id": "global",
       "tip": "RISC_SISTEMIC_FIRMA",
       "anchor": "#nereguli-21"
     },
     {
-      "titlu": "Furnizor cu indicatori cumulați — 3 categorii",
+      "titlu": "Furnizor cu indicatori cumulați — 5 categorii",
       "severitate": "CRITIC",
-      "descriere": "<strong>PERCONS EU</strong> (CUI 25535239) apare în <strong>3 categorii de indicatori</strong>: APROAPE_DE_PRAG, OFERTANT_UNIC, VALOARE_ROTUNDA_SUSPECTA. Contractele distincte cu semnale: <strong>7</strong>, în valoare de <strong>891K RON</strong> (fiecare contract numărat o singură dată). Cumulul p",
-      "furnizor": "PERCONS EU",
-      "valoare_ron": 891000.0,
-      "data": "2026-12-02",
-      "contract_id": "global",
-      "tip": "RISC_SISTEMIC_FIRMA",
-      "anchor": "#nereguli-19"
-    },
-    {
-      "titlu": "Furnizor cu indicatori cumulați — 4 categorii",
-      "severitate": "CRITIC",
-      "descriere": "<strong>UNITH2B</strong> (CUI 31279763) apare în <strong>4 categorii de indicatori</strong>: APROAPE_DE_PRAG, FRAGMENTARE, OFERTANT_UNIC, VALOARE_ROTUNDA_SUSPECTA. Contractele distincte cu semnale: <strong>5</strong>, în valoare de <strong>755K RON</strong> (fiecare contract numărat o singură dată).",
+      "descriere": "<strong>UNITH2B</strong> (CUI 31279763) apare în <strong>5 categorii de indicatori</strong>: APROAPE_DE_PRAG, CONTRACTE_CONSECUTIVE, FRAGMENTARE, OFERTANT_UNIC, VALOARE_ROTUNDA_SUSPECTA. Contractele distincte cu semnale: <strong>6</strong>, în valoare de <strong>1.02 mil. RON</strong> (fiecare contr",
       "furnizor": "UNITH2B",
-      "valoare_ron": 755000.0,
-      "data": "2026-12-02",
+      "valoare_ron": 1025000.0,
+      "data": "2026-12-16",
       "contract_id": "global",
       "tip": "RISC_SISTEMIC_FIRMA",
       "anchor": "#nereguli-24"
@@ -211,10 +200,21 @@
     {
       "titlu": "Furnizor cu indicatori cumulați — 3 categorii",
       "severitate": "CRITIC",
+      "descriere": "<strong>PERCONS EU</strong> (CUI 25535239) apare în <strong>3 categorii de indicatori</strong>: APROAPE_DE_PRAG, OFERTANT_UNIC, VALOARE_ROTUNDA_SUSPECTA. Contractele distincte cu semnale: <strong>7</strong>, în valoare de <strong>891K RON</strong> (fiecare contract numărat o singură dată). Cumulul p",
+      "furnizor": "PERCONS EU",
+      "valoare_ron": 891000.0,
+      "data": "2026-12-16",
+      "contract_id": "global",
+      "tip": "RISC_SISTEMIC_FIRMA",
+      "anchor": "#nereguli-19"
+    },
+    {
+      "titlu": "Furnizor cu indicatori cumulați — 3 categorii",
+      "severitate": "CRITIC",
       "descriere": "<strong>PANORAMIC CONCEPT CONS</strong> (CUI 37655409) apare în <strong>3 categorii de indicatori</strong>: APROAPE_DE_PRAG, OFERTANT_UNIC, VALOARE_ROTUNDA_SUSPECTA. Contractele distincte cu semnale: <strong>3</strong>, în valoare de <strong>735K RON</strong> (fiecare contract numărat o singură dată",
       "furnizor": "PANORAMIC CONCEPT CONS",
       "valoare_ron": 735000.0,
-      "data": "2026-12-02",
+      "data": "2026-12-16",
       "contract_id": "global",
       "tip": "RISC_SISTEMIC_FIRMA",
       "anchor": "#nereguli-23"
@@ -243,6 +243,11 @@
     }
   ],
   "top_firme": [
+    {
+      "nume": "SC OMNI CONSTRUCT LOGISTIC S.R.L.",
+      "valoare_ron": 32397150.58,
+      "nr_contracte": 2
+    },
     {
       "nume": "SANTIA PARTNER CONSTRUCT",
       "valoare_ron": 29508940.74,
@@ -285,11 +290,6 @@
     },
     {
       "nume": "SC OLTENIA GARDEN SRL",
-      "valoare_ron": 14088258.9,
-      "nr_contracte": 1
-    },
-    {
-      "nume": "ACG CONSTRUCTION & PROJECTS",
       "valoare_ron": 14088258.9,
       "nr_contracte": 1
     }

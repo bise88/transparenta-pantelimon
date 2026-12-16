@@ -1,7 +1,7 @@
 {
-  "data_curenta": "2026-12-02T00:04:05.264570",
-  "data_anterioara": "2026-11-23T14:22:25.663871",
-  "nereguli_noi": 8,
+  "data_curenta": "2026-12-16T01:25:48.807869",
+  "data_anterioara": "2026-12-02T00:04:36.958897",
+  "nereguli_noi": 12,
   "nereguli_rezolvate": 0,
   "scor_transparenta": 19,
   "top_noi": [
@@ -16,10 +16,10 @@
       "index": 2
     },
     {
-      "titlu": "Semnal: valoare aproape de prag",
+      "titlu": "Un singur ofertant raportat în date",
       "severitate": "MAJOR",
       "index": 3
     }
   ],
-  "date_seap_pana_la": "2026-11-27"
+  "date_seap_pana_la": "2026-12-10"
 }

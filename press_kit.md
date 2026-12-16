@@ -1,4 +1,4 @@
-# Press kit — Transparența Pantelimon (02.12.2026)
+# Press kit — Transparența Pantelimon (16.12.2026)
 
 Monitorizare cetățenească automată a achizițiilor publice — Orașul Pantelimon.
 
@@ -6,11 +6,11 @@ Monitorizare cetățenească automată a achizițiilor publice — Orașul Pante
 
 | Indicator | Valoare |
 |---|---|
-| Semnale automate totale | 370 |
-| Contracte unice cu semnale | 263 |
-| Critice / Majore / Medii | 31 / 102 / 237 |
-| Contracte analizate | 782 |
-| Valoare totală contracte | 173.69 M RON |
+| Semnale automate totale | 382 |
+| Contracte unice cu semnale | 273 |
+| Critice / Majore / Medii | 31 / 107 / 244 |
+| Contracte analizate | 803 |
+| Valoare totală contracte | 199.07 M RON |
 | Scor transparență | 19/100 |
 
 ## Top 5 semnale (severitate + valoare)
@@ -23,11 +23,11 @@ Monitorizare cetățenească automată a achizițiilor publice — Orașul Pante
 
 ## Top 5 firme după valoare contracte
 
-1. **SANTIA PARTNER CONSTRUCT** — 29.51 M RON (1 contracte)
-2. **YARDMAN** — 29.51 M RON (1 contracte)
-3. **ALA EXPERT CONSTRUCT** — 29.51 M RON (1 contracte)
-4. **ROMCO SYSTEM S.R.L.** — 24.74 M RON (1 contracte)
-5. **GLOBEXTERRA** — 24.74 M RON (1 contracte)
+1. **SC OMNI CONSTRUCT LOGISTIC S.R.L.** — 32.40 M RON (2 contracte)
+2. **SANTIA PARTNER CONSTRUCT** — 29.51 M RON (1 contracte)
+3. **YARDMAN** — 29.51 M RON (1 contracte)
+4. **ALA EXPERT CONSTRUCT** — 29.51 M RON (1 contracte)
+5. **ROMCO SYSTEM S.R.L.** — 24.74 M RON (1 contracte)
 
 ## Date deschise
 
@@ -49,4 +49,4 @@ https://transparenta-pantelimon.eu/despre.html
 Semnalele sunt indicatori euristici și nu reprezintă constatări juridice sau prejudicii.
 
 ---
-*Generat automat de monitor_pantelimon.py la 2026-12-02*
+*Generat automat de monitor_pantelimon.py la 2026-12-16*
